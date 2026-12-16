@@ -3,191 +3,6 @@
   "description": "Chrome/Edgeブラウザの自動起動、要素クリック、フォーム自動入力、テーブル抽出、ダイアログ処理、複数タブ管理などを提供します",
   "group": "ウェブ自動化",
   "actions": {
-    "WebActionChainsPerform": {
-      "display_name": "アクションチェーン実行",
-      "description": "ドラッグ＆ドロップ、キーボードショートカットなど一連の連続ブラウザ操作を順次実行します",
-      "keywords": [
-        "アクションチェーン",
-        "連続操作",
-        "ドラッグ",
-        "ジェスチャー"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "ブラウザドライバ",
-          "description": "ブラウザセッションまたはドライバオブジェクト"
-        }
-      }
-    },
-    "WebActionClick": {
-      "display_name": "アクションチェーン: クリック",
-      "description": "連続アクションにマウスクリックを追加します",
-      "keywords": [
-        "アクションクリック",
-        "チェーンクリック",
-        "マウスクリック"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        }
-      }
-    },
-    "WebActionClickHold": {
-      "display_name": "アクションチェーン: マウス長押し",
-      "description": "ドラッグ操作のためにマウスの左ボタンを押したままにします",
-      "keywords": [
-        "マウス長押し",
-        "クリック長押し",
-        "マウスダウン"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        }
-      }
-    },
-    "WebActionDoubleClick": {
-      "display_name": "アクションチェーン: ダブルクリック",
-      "description": "連続アクションにマウスダブルクリックを追加します",
-      "keywords": [
-        "ダブルクリック",
-        "チェーンダブルクリック"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        }
-      }
-    },
-    "WebActionDragDrop": {
-      "display_name": "アクションチェーン: ドラッグ＆ドロップ",
-      "description": "Web要素をドラッグしてターゲット位置または要素にドロップします",
-      "keywords": [
-        "ドラッグ＆ドロップ",
-        "スライダードラッグ",
-        "並べ替え"
-      ],
-      "fields": {
-        "source": {
-          "display_name": "ソース要素 / キャプチャ元",
-          "description": "ドラッグ元の要素またはスクリーンショット対象"
-        },
-        "target": {
-          "display_name": "ドロップ先",
-          "description": "ドラッグ先のターゲット位置または要素"
-        }
-      }
-    },
-    "WebActionKeyDown": {
-      "display_name": "アクションチェーン: キー押下",
-      "description": "Ctrl、Shift、Altなどのキーを押したままにします",
-      "keywords": [
-        "キー押下",
-        "修飾キー",
-        "キー長押し"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "key": {
-          "display_name": "キー名",
-          "description": "キーコードまたは修飾キー名 (例: Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionKeyUp": {
-      "display_name": "アクションチェーン: キー解放",
-      "description": "押していた修飾キーを離します",
-      "keywords": [
-        "キー解放",
-        "キーを離す",
-        "修飾キー解除"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "key": {
-          "display_name": "キー名",
-          "description": "キーコードまたは修飾キー名 (例: Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionMoveTo": {
-      "display_name": "アクションチェーン: マウス移動",
-      "description": "カーソルを指定のWeb要素上に移動しホバー効果をシミュレートします",
-      "keywords": [
-        "マウス移動",
-        "ホバー",
-        "カーソル移動"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "offset": {
-          "display_name": "オフセット座標",
-          "description": "要素の左上からのピクセルオフセット (x, y)"
-        }
-      }
-    },
-    "WebActionPause": {
-      "display_name": "アクションチェーン: 一時停止",
-      "description": "指定ミリ秒待機し、自然な人間の操作遅延を再現します",
-      "keywords": [
-        "一時停止",
-        "待機",
-        "ディレイ"
-      ],
-      "fields": {
-        "value": {
-          "display_name": "値 / コンテンツ",
-          "description": "入力文字列、実行するJavaScriptコード、待機時間またはフレーム識別子"
-        }
-      }
-    },
-    "WebActionRelease": {
-      "display_name": "アクションチェーン: マウスボタン解放",
-      "description": "押されていたマウスボタンを離し、ドラッグを完了します",
-      "keywords": [
-        "マウスボタン解放",
-        "マウスアップ",
-        "ドラッグ終了"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        }
-      }
-    },
-    "WebActionSendText": {
-      "display_name": "アクションチェーン: テキスト入力",
-      "description": "アクションチェーン内で文字列を入力します",
-      "keywords": [
-        "テキスト入力",
-        "文字入力",
-        "チェーン入力"
-      ],
-      "fields": {
-        "text": {
-          "display_name": "テキスト内容",
-          "description": "入力または照合するテキスト文字列"
-        },
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        }
-      }
-    },
     "WebCookies": {
       "display_name": "Cookie取得",
       "description": "現在のWebページセッションからCookie情報を取得します",
@@ -366,21 +181,6 @@
         }
       }
     },
-    "WebFocusDefaultFrame": {
-      "display_name": "デフォルトフレームに戻る",
-      "description": "iframeの入れ子から抜け、最上位のメインページに戻ります",
-      "keywords": [
-        "デフォルトフレーム",
-        "メインフレーム",
-        "iframe脱出"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "ブラウザドライバ",
-          "description": "ブラウザセッションまたはドライバオブジェクト"
-        }
-      }
-    },
     "WebGetElement": {
       "display_name": "Web要素を検索・取得",
       "description": "ID、CSS、XPathなどを用いてWeb要素を検索・取得します",
@@ -452,6 +252,10 @@
         "browser": {
           "display_name": "ブラウザの種類",
           "description": "ブラウザ種別または実行可能ファイル (例: Chrome, Edge, Firefox)"
+        },
+        "close_policy": {
+          "display_name": "終了時クローズポリシー",
+          "description": "フロー終了時のブラウザ終了ポリシー (keep: 維持 / close_if_launched: 新規起動時のみ閉じる / close_tab: タブのみ閉じる / always: 常に閉じる)"
         }
       }
     },
@@ -489,25 +293,6 @@
         }
       }
     },
-    "WebSwitchToFrame": {
-      "display_name": "フレームに切り替え",
-      "description": "ページ内に埋め込まれたiframeサブフレームにフォーカスを切り替えます",
-      "keywords": [
-        "フレーム切り替え",
-        "iframe切り替え",
-        "サブフレーム"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "ブラウザドライバ",
-          "description": "ブラウザセッションまたはドライバオブジェクト"
-        },
-        "value": {
-          "display_name": "値 / コンテンツ",
-          "description": "入力文字列、実行するJavaScriptコード、待機時間またはフレーム識別子"
-        }
-      }
-    },
     "WebUploadFile": {
       "display_name": "ファイルをサイレントアップロード",
       "description": "ファイル選択フォームにローカルファイルパスを入力してアップロードします",
@@ -531,32 +316,91 @@
         }
       }
     },
-    "WebWaitAlert": {
-      "display_name": "アラート待機",
-      "description": "JavaScriptのアラートダイアログが表示されるまで待機します",
+    "WebWait": {
+      "display_name": "Web条件待機",
+      "description": "要素の準備完了、状態変化、タイトル一致、またはアラートダイアログの表示を統一待機",
       "keywords": [
-        "アラート待機",
-        "ダイアログ待機",
-        "ポップアップ待機"
+        "条件待機",
+        "要素待機",
+        "web_wait",
+        "wait_condition"
       ],
       "fields": {
         "driver": {
           "display_name": "ブラウザドライバ",
           "description": "ブラウザセッションまたはドライバオブジェクト"
         },
-        "timeout": {
-          "display_name": "タイムアウト (秒)",
-          "description": "条件が満たされるまでの最大待機秒数"
+        "target": {
+          "display_name": "対象要素/タイトル",
+          "description": "要素セレクタまたは期待するタイトル文字列"
+        },
+        "condition": {
+          "display_name": "待機条件",
+          "description": "待機条件: Clickable, Visible, Hidden, Presence, Title, Alert, Frame"
+        },
+        "timeout_ms": {
+          "display_name": "タイムアウト (ミリ秒)",
+          "description": "待機の最大ミリ秒数 (デフォルト: 5000)"
         }
       }
     },
-    "WebWaitClickable": {
-      "display_name": "クリック可能になるまで待機",
-      "description": "対象のWeb要素が表示されクリック可能になるまで待機します",
+    "WebSwitchFrame": {
+      "display_name": "フレーム切り替え",
+      "description": "指定された iframe への切り替えまたは最上位ドキュメントへの復帰",
       "keywords": [
-        "クリック可能待機",
-        "ボタン有効待機",
-        "操作可能"
+        "フレーム切り替え",
+        "iframe切り替え",
+        "web_switch_frame"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "ブラウザドライバ",
+          "description": "ブラウザセッションまたはドライバオブジェクト"
+        },
+        "frame": {
+          "display_name": "対象フレーム",
+          "description": "iframeセレクタまたは 'default' / 'top'"
+        }
+      }
+    },
+    "WebDragDrop": {
+      "display_name": "ドラッグ＆ドロップ",
+      "description": "要素を目標位置へドラッグするか、ピクセルオフセットでスライド移動",
+      "keywords": [
+        "ドラッグ＆ドロップ",
+        "スライダー操作",
+        "web_drag_drop"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "ブラウザドライバ",
+          "description": "ブラウザセッションまたはドライバオブジェクト"
+        },
+        "source": {
+          "display_name": "元の要素",
+          "description": "ドラッグする要素のセレクタまたはハンドル"
+        },
+        "target": {
+          "display_name": "目標要素 (任意)",
+          "description": "ドロップ先の要素セレクタまたはハンドル"
+        },
+        "offset_x": {
+          "display_name": "水平オフセット (px)",
+          "description": "水平移動ピクセル数"
+        },
+        "offset_y": {
+          "display_name": "垂直オフセット (px)",
+          "description": "垂直移動ピクセル数"
+        }
+      }
+    },
+    "WebHover": {
+      "display_name": "マウスホバー",
+      "description": "指定した要素の上にマウスポインタをホバーし、メニュー等を表示",
+      "keywords": [
+        "マウスホバー",
+        "要素ホバー",
+        "web_hover"
       ],
       "fields": {
         "driver": {
@@ -565,162 +409,26 @@
         },
         "element": {
           "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "timeout": {
-          "display_name": "タイムアウト (秒)",
-          "description": "条件が満たされるまでの最大待機秒数"
-        },
-        "by": {
-          "display_name": "ロケータ戦略",
-          "description": "要素の検索戦略 (例: id, css, xpath, name, tag_name)"
+          "description": "対象要素のセレクタまたはハンドル"
         }
       }
     },
-    "WebWaitFrameAvailable": {
-      "display_name": "フレーム利用可能まで待機",
-      "description": "iframeが利用可能になるまで待機し、自動的に切り替えます",
+    "WebActionChains": {
+      "display_name": "アクションチェーン一括実行",
+      "description": "複雑なマウスおよびキーボード連続アクションをバッチでアトミック実行",
       "keywords": [
-        "フレーム待機",
-        "iframe待機",
-        "フレーム利用可能"
+        "アクションチェーン一括実行",
+        "連続アクション",
+        "web_action_chains"
       ],
       "fields": {
         "driver": {
           "display_name": "ブラウザドライバ",
           "description": "ブラウザセッションまたはドライバオブジェクト"
         },
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "timeout": {
-          "display_name": "タイムアウト (秒)",
-          "description": "条件が満たされるまでの最大待機秒数"
-        },
-        "by": {
-          "display_name": "ロケータ戦略",
-          "description": "要素の検索戦略 (例: id, css, xpath, name, tag_name)"
-        }
-      }
-    },
-    "WebWaitPresence": {
-      "display_name": "要素の存在を待機",
-      "description": "対象要素がDOMツリー上に読み込まれるまで待機します",
-      "keywords": [
-        "要素存在待機",
-        "DOM読み込み待機",
-        "要素生成"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "ブラウザドライバ",
-          "description": "ブラウザセッションまたはドライバオブジェクト"
-        },
-        "timeout": {
-          "display_name": "タイムアウト (秒)",
-          "description": "条件が満たされるまでの最大待機秒数"
-        },
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "by": {
-          "display_name": "ロケータ戦略",
-          "description": "要素の検索戦略 (例: id, css, xpath, name, tag_name)"
-        },
-        "mode": {
-          "display_name": "一致モード",
-          "description": "単一要素か複数要素か: first (最初) または all (すべて)"
-        }
-      }
-    },
-    "WebWaitTitle": {
-      "display_name": "タイトル待機",
-      "description": "ブラウザのタイトルが期待する文字列に一致または含むまで待機します",
-      "keywords": [
-        "タイトル待機",
-        "タイトル一致",
-        "ページタイトル"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "ブラウザドライバ",
-          "description": "ブラウザセッションまたはドライバオブジェクト"
-        },
-        "text": {
-          "display_name": "テキスト内容",
-          "description": "入力または照合するテキスト文字列"
-        },
-        "timeout": {
-          "display_name": "タイムアウト (秒)",
-          "description": "条件が満たされるまでの最大待機秒数"
-        },
-        "method": {
-          "display_name": "一致方法",
-          "description": "タイトル一致方式: contains (部分一致), exact (完全一致), regex (正規表現)"
-        }
-      }
-    },
-    "WebWaitVisibilityByElement": {
-      "display_name": "要素の可視性を待機",
-      "description": "既存のWeb要素が可視または不可視になるまで待機します",
-      "keywords": [
-        "可視性待機",
-        "要素表示待機",
-        "非表示待機"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "ブラウザドライバ",
-          "description": "ブラウザセッションまたはドライバオブジェクト"
-        },
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "timeout": {
-          "display_name": "タイムアウト (秒)",
-          "description": "条件が満たされるまでの最大待機秒数"
-        },
-        "visibility": {
-          "display_name": "可視性状態",
-          "description": "期待する可視状態: visible (可視) または hidden (非表示)"
-        }
-      }
-    },
-    "WebWaitVisibilityByLocator": {
-      "display_name": "ロケータによる可視性待機",
-      "description": "指定ロケータに一致する要素が表示または非表示になるまで待機します",
-      "keywords": [
-        "ロケータ可視性",
-        "要素表示待機",
-        "セレクタ表示"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "ブラウザドライバ",
-          "description": "ブラウザセッションまたはドライバオブジェクト"
-        },
-        "element": {
-          "display_name": "対象要素",
-          "description": "Web要素ハンドルまたはセレクタ一致式"
-        },
-        "timeout": {
-          "display_name": "タイムアウト (秒)",
-          "description": "条件が満たされるまでの最大待機秒数"
-        },
-        "by": {
-          "display_name": "ロケータ戦略",
-          "description": "要素の検索戦略 (例: id, css, xpath, name, tag_name)"
-        },
-        "visibility": {
-          "display_name": "可視性状態",
-          "description": "期待する可視状態: visible (可視) または hidden (非表示)"
-        },
-        "mode": {
-          "display_name": "一致モード",
-          "description": "単一要素か複数要素か: first (最初) または all (すべて)"
+        "steps": {
+          "display_name": "ステップ一覧 (JSON)",
+          "description": "順序付きアクションステップの JSON 配列"
         }
       }
     }

@@ -3,195 +3,6 @@
   "description": "提供自动打开 Chrome/Edge 浏览器、点击网页元素、自动填写表单、提取网页表格、处理弹窗与多标签页管理等功能",
   "group": "网页自动化",
   "actions": {
-    "WebActionChainsPerform": {
-      "display_name": "执行动作链",
-      "description": "按顺序一次性执行滑动、按住拖拽或快捷键等一系列连续网页操作",
-      "keywords": [
-        "执行动作链",
-        "web_action_perform",
-        "chains_perform",
-        "gesture_perform"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "浏览器驱动",
-          "description": "浏览器会话或驱动对象"
-        }
-      }
-    },
-    "WebActionClick": {
-      "display_name": "动作链.点击",
-      "description": "在连续动作中添加一次鼠标点击操作",
-      "keywords": [
-        "动作链点击",
-        "web_action_click",
-        "action_click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        }
-      }
-    },
-    "WebActionClickHold": {
-      "display_name": "动作链.按住鼠标",
-      "description": "在连续动作中按住鼠标左键不放，常用于拖拽或手势操作",
-      "keywords": [
-        "动作链按住",
-        "web_action_click_hold",
-        "action_mouse_down"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        }
-      }
-    },
-    "WebActionDoubleClick": {
-      "display_name": "动作链.双击",
-      "description": "在连续动作中添加一次鼠标双击操作",
-      "keywords": [
-        "动作链双击",
-        "web_action_double_click",
-        "action_double_click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        }
-      }
-    },
-    "WebActionDragDrop": {
-      "display_name": "动作链.拖拽",
-      "description": "将网页上的某个元素拖拽并放置到目标位置，常用于滑块验证码或排序",
-      "keywords": [
-        "动作链拖拽",
-        "web_action_drag_drop",
-        "drag_and_drop",
-        "slider_drag"
-      ],
-      "fields": {
-        "source": {
-          "display_name": "源元素/画面源",
-          "description": "拖拽操作的起始源元素或截图目标源"
-        },
-        "target": {
-          "display_name": "放置目标",
-          "description": "拖拽放置的目标位置或目标元素"
-        }
-      }
-    },
-    "WebActionKeyDown": {
-      "display_name": "动作链.按下修饰键",
-      "description": "在连续动作中按住某个键盘控制键 (如 Ctrl、Shift 或 Alt)",
-      "keywords": [
-        "动作链按下键",
-        "web_action_key_down",
-        "action_key_down"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "key": {
-          "display_name": "按键名称",
-          "description": "键盘按键代码或控制键名称 (如 Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionKeyUp": {
-      "display_name": "动作链.释放修饰键",
-      "description": "在连续动作中松开之前按住的键盘控制键",
-      "keywords": [
-        "动作链释放键",
-        "web_action_key_up",
-        "action_key_up"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "key": {
-          "display_name": "按键名称",
-          "description": "键盘按键代码或控制键名称 (如 Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionMoveTo": {
-      "display_name": "动作链.移动鼠标",
-      "description": "让鼠标光标平滑移动到指定网页元素上方，模拟鼠标悬停 (Hover) 效果",
-      "keywords": [
-        "动作链移动",
-        "web_action_move_to",
-        "hover",
-        "mouse_move"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "offset": {
-          "display_name": "偏移坐标",
-          "description": "相对元素左上角的像素偏移量 (x, y)"
-        }
-      }
-    },
-    "WebActionPause": {
-      "display_name": "动作链.暂停",
-      "description": "在连续动作中暂停等待指定的毫秒时间，模拟真人操作停顿",
-      "keywords": [
-        "动作链暂停",
-        "web_action_pause",
-        "action_pause",
-        "pause_ms"
-      ],
-      "fields": {
-        "value": {
-          "display_name": "参数值/内容",
-          "description": "输入文字、执行的JS脚本、等待时间或框架名称"
-        }
-      }
-    },
-    "WebActionRelease": {
-      "display_name": "动作链.释放鼠标",
-      "description": "在连续动作中松开鼠标按键，结束拖拽操作",
-      "keywords": [
-        "动作链释放",
-        "web_action_release",
-        "action_mouse_up"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        }
-      }
-    },
-    "WebActionSendText": {
-      "display_name": "动作链.输入文本",
-      "description": "在连续动作中输入一段指定的文字",
-      "keywords": [
-        "动作链输入",
-        "web_action_send_text",
-        "action_send_text"
-      ],
-      "fields": {
-        "text": {
-          "display_name": "文本内容",
-          "description": "要输入或匹配的文字内容"
-        },
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        }
-      }
-    },
     "WebCookies": {
       "display_name": "获取Cookies",
       "description": "获取当前网页的所有 Cookie 登录凭据信息",
@@ -240,7 +51,7 @@
     },
     "WebElementClear": {
       "display_name": "清空输入框",
-      "description": "清空网页输入框或文本域中已有的文字内容",
+      "description": "清空网页输入框或文本域中已有的文字内容 (支持 3 秒 Auto-Wait 自动重试)",
       "keywords": [
         "清空输入框",
         "web_clear",
@@ -256,7 +67,7 @@
     },
     "WebElementClick": {
       "display_name": "点击网页元素",
-      "description": "自动点击网页上的按钮、链接或选项元素",
+      "description": "自动等待元素处于可交互状态并触发点击 (支持 3 秒 Auto-Wait 自动重试与拟人手势)",
       "keywords": [
         "点击元素",
         "web_click",
@@ -308,10 +119,11 @@
       }
     },
     "WebElementSendText": {
-      "display_name": "输入文本",
-      "description": "向网页输入框中自动打字输入文本内容",
+      "display_name": "网页元素输入文本",
+      "description": "向网页输入框中自动打字输入文本内容 (支持 3 秒 Auto-Wait 自动重试)",
       "keywords": [
-        "输入文本",
+        "网页输入",
+        "网页元素输入",
         "web_send_text",
         "type_text",
         "input_text",
@@ -386,25 +198,9 @@
         }
       }
     },
-    "WebFocusDefaultFrame": {
-      "display_name": "返回主框架",
-      "description": "从嵌套的 iframe 框架中退出，回到网页最外层主体页面",
-      "keywords": [
-        "返回主框架",
-        "web_default_frame",
-        "top_frame",
-        "exit_iframe"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "浏览器驱动",
-          "description": "浏览器会话或驱动对象"
-        }
-      }
-    },
     "WebGetElement": {
       "display_name": "获取网页元素",
-      "description": "使用文字、ID 或选择器定位并获取网页上的特定按钮或元素",
+      "description": "使用 CSS、XPath、ID 或 Shadow DOM 递归穿透选择器 (shadow= / pierce= / >>>) 定位并获取网页元素",
       "keywords": [
         "获取元素",
         "web_get_element",
@@ -424,7 +220,7 @@
         },
         "by": {
           "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
+          "description": "元素定位策略 (如 id, css, xpath, name, tag_name, shadow)"
         }
       }
     },
@@ -455,7 +251,7 @@
     },
     "WebOpen": {
       "display_name": "打开网页",
-      "description": "打开指定的网址，或自动连接已打开的浏览器",
+      "description": "启动或接管 Chrome/Edge 浏览器，支持指定 Profile 目录与 CDP Stealth 防检测伪装",
       "keywords": [
         "打开网页",
         "web_open",
@@ -481,6 +277,10 @@
         "browser": {
           "display_name": "浏览器类型",
           "description": "目标浏览器类型或可执行文件 (如 Chrome, Edge, Firefox)"
+        },
+        "close_policy": {
+          "display_name": "退出关闭策略",
+          "description": "流程结束时的浏览器关闭策略 (keep 保持打开 / close_if_launched 仅关新启浏览器 / close_tab 仅关标签页 / always 总是关闭)"
         }
       }
     },
@@ -520,26 +320,6 @@
         }
       }
     },
-    "WebSwitchToFrame": {
-      "display_name": "切换到框架",
-      "description": "切换进入网页中嵌入的 iframe 子页面框架中",
-      "keywords": [
-        "切换框架",
-        "web_switch_frame",
-        "switch_iframe",
-        "enter_frame"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "浏览器驱动",
-          "description": "浏览器会话或驱动对象"
-        },
-        "value": {
-          "display_name": "参数值/内容",
-          "description": "输入文字、执行的JS脚本、等待时间或框架名称"
-        }
-      }
-    },
     "WebUploadFile": {
       "display_name": "静默上传文件",
       "description": "自动向网页的文件上传按钮中填入本地文件路径，快速完成上传",
@@ -564,34 +344,98 @@
         }
       }
     },
-    "WebWaitAlert": {
-      "display_name": "等待弹窗",
-      "description": "等待网页弹出提示弹窗出现后再继续",
+    "WebWait": {
+      "display_name": "等待网页条件",
+      "description": "统一等待网页元素就绪、状态变更、标题匹配或弹窗出现",
       "keywords": [
-        "等待弹窗",
-        "web_wait_alert",
-        "wait_dialog",
-        "alert_present"
+        "等待",
+        "等待元素",
+        "web_wait",
+        "wait_condition",
+        "wait_element"
       ],
       "fields": {
         "driver": {
           "display_name": "浏览器驱动",
           "description": "浏览器会话或驱动对象"
         },
-        "timeout": {
-          "display_name": "超时时间 (秒)",
-          "description": "等待条件成立的最长超时秒数"
+        "target": {
+          "display_name": "目标元素/标题",
+          "description": "网页元素句柄、CSS/XPath选择器或期望的网页标题"
+        },
+        "condition": {
+          "display_name": "等待条件",
+          "description": "等待状态条件: Clickable, Visible, Hidden, Presence, Title, Alert, Frame"
+        },
+        "timeout_ms": {
+          "display_name": "超时时间 (毫秒)",
+          "description": "等待条件成立的最长毫秒数 (默认 5000)"
         }
       }
     },
-    "WebWaitClickable": {
-      "display_name": "等待元素可点击",
-      "description": "等待网页上的某个按钮变为可点击状态",
+    "WebSwitchFrame": {
+      "display_name": "切换网页框架",
+      "description": "切换操作上下文至指定的 iframe 子框架或返回顶层主文档",
       "keywords": [
-        "等待可点击",
-        "web_wait_clickable",
-        "wait_clickable",
-        "wait_enabled"
+        "切换iframe",
+        "切出iframe",
+        "web_switch_frame",
+        "switch_to_frame",
+        "exit_frame"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "浏览器驱动",
+          "description": "浏览器会话或驱动对象"
+        },
+        "frame": {
+          "display_name": "目标框架",
+          "description": "iframe选择器、索引或输入 'default' / 'top' 返回主页面"
+        }
+      }
+    },
+    "WebDragDrop": {
+      "display_name": "网页拖拽/滑块拖动",
+      "description": "拖拽网页元素到目标位置或按指定的水平/垂直像素偏移量滑动",
+      "keywords": [
+        "网页拖拽",
+        "滑块拖动",
+        "web_drag_drop",
+        "drag_and_drop",
+        "slide_offset"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "浏览器驱动",
+          "description": "浏览器会话或驱动对象"
+        },
+        "source": {
+          "display_name": "源元素",
+          "description": "要拖拽的源元素句柄或选择器"
+        },
+        "target": {
+          "display_name": "目标元素 (可选)",
+          "description": "放置的目标元素句柄或选择器"
+        },
+        "offset_x": {
+          "display_name": "水平偏移 (像素)",
+          "description": "水平拖拽距离 (用于滑块)"
+        },
+        "offset_y": {
+          "display_name": "垂直偏移 (像素)",
+          "description": "垂直拖拽距离"
+        }
+      }
+    },
+    "WebHover": {
+      "display_name": "鼠标悬停",
+      "description": "将鼠标指针悬停在指定网页元素上方，触发浮层菜单或下拉提示",
+      "keywords": [
+        "鼠标悬停",
+        "悬浮",
+        "web_hover",
+        "mouse_hover",
+        "move_to_element"
       ],
       "fields": {
         "driver": {
@@ -601,166 +445,27 @@
         "element": {
           "display_name": "目标元素",
           "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "timeout": {
-          "display_name": "超时时间 (秒)",
-          "description": "等待条件成立的最长超时秒数"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
         }
       }
     },
-    "WebWaitFrameAvailable": {
-      "display_name": "等待框架可用",
-      "description": "等待嵌入的 iframe 框架加载完成并自动进入",
+    "WebActionChains": {
+      "display_name": "批量执行动作链",
+      "description": "以批处理方式原子顺序执行复杂的鼠标与键盘连续动作步骤",
       "keywords": [
-        "等待框架",
-        "web_wait_frame",
-        "wait_iframe",
-        "frame_available"
+        "动作链批处理",
+        "连续手势",
+        "web_action_chains",
+        "batch_actions",
+        "complex_gestures"
       ],
       "fields": {
         "driver": {
           "display_name": "浏览器驱动",
           "description": "浏览器会话或驱动对象"
         },
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "timeout": {
-          "display_name": "超时时间 (秒)",
-          "description": "等待条件成立的最长超时秒数"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
-        }
-      }
-    },
-    "WebWaitPresence": {
-      "display_name": "等待元素呈现",
-      "description": "等待指定的网页元素在页面中加载出来",
-      "keywords": [
-        "等待呈现",
-        "web_wait_presence",
-        "wait_element",
-        "presence",
-        "wait_dom"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "浏览器驱动",
-          "description": "浏览器会话或驱动对象"
-        },
-        "timeout": {
-          "display_name": "超时时间 (秒)",
-          "description": "等待条件成立的最长超时秒数"
-        },
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
-        },
-        "mode": {
-          "display_name": "匹配模式",
-          "description": "匹配单个还是全部元素: first (首个) 或 all (全部)"
-        }
-      }
-    },
-    "WebWaitTitle": {
-      "display_name": "等待标题",
-      "description": "等待浏览器标题包含指定文字",
-      "keywords": [
-        "等待标题",
-        "web_wait_title",
-        "match_title",
-        "title_contains"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "浏览器驱动",
-          "description": "浏览器会话或驱动对象"
-        },
-        "text": {
-          "display_name": "文本内容",
-          "description": "要输入或匹配的文字内容"
-        },
-        "timeout": {
-          "display_name": "超时时间 (秒)",
-          "description": "等待条件成立的最长超时秒数"
-        },
-        "method": {
-          "display_name": "匹配方式",
-          "description": "标题匹配方式: contains (包含), exact (精确匹配), regex (正则匹配)"
-        }
-      }
-    },
-    "WebWaitVisibilityByElement": {
-      "display_name": "等待元素可见(元素)",
-      "description": "等待已找到的网页元素变为可见或隐藏",
-      "keywords": [
-        "等待可见",
-        "web_wait_visibility_element",
-        "wait_element_visible"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "浏览器驱动",
-          "description": "浏览器会话或驱动对象"
-        },
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "timeout": {
-          "display_name": "超时时间 (秒)",
-          "description": "等待条件成立的最长超时秒数"
-        },
-        "visibility": {
-          "display_name": "可见性期望",
-          "description": "期望的可见状态: visible (可见) 或 hidden (隐藏)"
-        }
-      }
-    },
-    "WebWaitVisibilityByLocator": {
-      "display_name": "等待元素可见(定位符)",
-      "description": "等待网页上的某个元素变为可见或隐藏状态",
-      "keywords": [
-        "等待可见",
-        "web_wait_visibility",
-        "wait_visible",
-        "locator_visible"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "浏览器驱动",
-          "description": "浏览器会话或驱动对象"
-        },
-        "element": {
-          "display_name": "目标元素",
-          "description": "网页元素句柄或选择器匹配表达式"
-        },
-        "timeout": {
-          "display_name": "超时时间 (秒)",
-          "description": "等待条件成立的最长超时秒数"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
-        },
-        "visibility": {
-          "display_name": "可见性期望",
-          "description": "期望的可见状态: visible (可见) 或 hidden (隐藏)"
-        },
-        "mode": {
-          "display_name": "匹配模式",
-          "description": "匹配单个还是全部元素: first (首个) 或 all (全部)"
+        "steps": {
+          "display_name": "动作步骤列表",
+          "description": "包含顺序动作指令对象的 JSON 数组"
         }
       }
     }

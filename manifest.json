@@ -1,249 +1,11 @@
 {
   "plugin_id": "xy_web",
   "name": "网页与浏览器自动化 (Web Automation)",
-  "version": "0.51.0",
+  "version": "0.56.0",
   "group": "Web",
   "group_icon": "🌐",
   "description": "提供自动打开 Chrome/Edge 浏览器、点击网页元素、自动填写表单、提取网页表格、处理弹窗与多标签页管理等功能",
   "actions": [
-    {
-      "tag": "WebActionChainsPerform",
-      "display_name": "执行动作链",
-      "icon": "⛓️",
-      "description": "按顺序一次性执行滑动、按住拖拽或快捷键等一系列连续网页操作",
-      "keywords": [
-        "执行动作链",
-        "web_action_perform",
-        "chains_perform",
-        "gesture_perform"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionClick",
-      "display_name": "动作链.点击",
-      "icon": "🖱️",
-      "description": "在连续动作中添加一次鼠标点击操作",
-      "keywords": [
-        "动作链点击",
-        "web_action_click",
-        "action_click"
-      ],
-      "fields": [
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionClickHold",
-      "display_name": "动作链.按住鼠标",
-      "icon": "✊",
-      "description": "在连续动作中按住鼠标左键不放，常用于拖拽或手势操作",
-      "keywords": [
-        "动作链按住",
-        "web_action_click_hold",
-        "action_mouse_down"
-      ],
-      "fields": [
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionDoubleClick",
-      "display_name": "动作链.双击",
-      "icon": "👆",
-      "description": "在连续动作中添加一次鼠标双击操作",
-      "keywords": [
-        "动作链双击",
-        "web_action_double_click",
-        "action_double_click"
-      ],
-      "fields": [
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionDragDrop",
-      "display_name": "动作链.拖拽",
-      "icon": "🖐️",
-      "description": "将网页上的某个元素拖拽并放置到目标位置，常用于滑块验证码或排序",
-      "keywords": [
-        "动作链拖拽",
-        "web_action_drag_drop",
-        "drag_and_drop",
-        "slider_drag"
-      ],
-      "fields": [
-        {
-          "name": "source",
-          "display_name": "source",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "target",
-          "display_name": "target",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionKeyDown",
-      "display_name": "动作链.按下修饰键",
-      "icon": "⬇️",
-      "description": "在连续动作中按住某个键盘控制键 (如 Ctrl、Shift 或 Alt)",
-      "keywords": [
-        "动作链按下键",
-        "web_action_key_down",
-        "action_key_down"
-      ],
-      "fields": [
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "key",
-          "display_name": "key",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionKeyUp",
-      "display_name": "动作链.释放修饰键",
-      "icon": "⬆️",
-      "description": "在连续动作中松开之前按住的键盘控制键",
-      "keywords": [
-        "动作链释放键",
-        "web_action_key_up",
-        "action_key_up"
-      ],
-      "fields": [
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "key",
-          "display_name": "key",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionMoveTo",
-      "display_name": "动作链.移动鼠标",
-      "icon": "↗️",
-      "description": "让鼠标光标平滑移动到指定网页元素上方，模拟鼠标悬停 (Hover) 效果",
-      "keywords": [
-        "动作链移动",
-        "web_action_move_to",
-        "hover",
-        "mouse_move"
-      ],
-      "fields": [
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "offset",
-          "display_name": "offset",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionPause",
-      "display_name": "动作链.暂停",
-      "icon": "⏸️",
-      "description": "在连续动作中暂停等待指定的毫秒时间，模拟真人操作停顿",
-      "keywords": [
-        "动作链暂停",
-        "web_action_pause",
-        "action_pause",
-        "pause_ms"
-      ],
-      "fields": [
-        {
-          "name": "value",
-          "display_name": "value",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionRelease",
-      "display_name": "动作链.释放鼠标",
-      "icon": "✋",
-      "description": "在连续动作中松开鼠标按键，结束拖拽操作",
-      "keywords": [
-        "动作链释放",
-        "web_action_release",
-        "action_mouse_up"
-      ],
-      "fields": [
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebActionSendText",
-      "display_name": "动作链.输入文本",
-      "icon": "💬",
-      "description": "在连续动作中输入一段指定的文字",
-      "keywords": [
-        "动作链输入",
-        "web_action_send_text",
-        "action_send_text"
-      ],
-      "fields": [
-        {
-          "name": "text",
-          "display_name": "text",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
     {
       "tag": "WebCookies",
       "display_name": "获取Cookies",
@@ -258,22 +20,55 @@
       ],
       "fields": [
         {
-          "name": "format",
-          "display_name": "format",
-          "intrinsic_type": "String"
+          "name": "driver",
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "name": "format",
+          "display_name": "导出格式",
+          "intrinsic_type": "Enum",
+          "default_type": "Enum",
+          "enum_type": "CookieExportFormat",
+          "presets": [
+            "JSON",
+            "Raw",
+            "Header"
+          ],
+          "group": "凭据提取"
         },
         {
           "name": "name",
-          "display_name": "name",
-          "intrinsic_type": "String"
+          "display_name": "指定 Cookie 名称",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "凭据提取"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "管理网页Cookies",
+        "获取Cookie列表",
+        "设置Cookie",
+        "删除Cookie",
+        "导入导出Cookie",
+        "管理網頁Cookies",
+        "獲取Cookie列表",
+        "manage web cookies",
+        "get cookies list",
+        "set browser cookie",
+        "delete cookie",
+        "Cookie管理",
+        "Cookie一覧取得",
+        "웹 쿠키 관리",
+        "쿠키 목록 조회",
+        "Cookies verwalten",
+        "Cookie-Liste abrufen",
+        "gérer cookies web",
+        "obtenir liste cookies"
+      ]
     },
     {
       "tag": "WebElementAttribute",
@@ -290,16 +85,59 @@
       "fields": [
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "目标元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素设置"
         },
         {
           "name": "attribute",
-          "display_name": "attribute",
-          "intrinsic_type": "String"
+          "display_name": "属性名称",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "属性名称",
+          "presets": [
+            "value",
+            "href",
+            "src",
+            "innerText",
+            "innerHTML",
+            "class",
+            "style",
+            "title",
+            "placeholder",
+            "disabled",
+            "checked"
+          ]
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "获取元素属性",
+        "读取HTML属性值",
+        "查询DOM属性",
+        "读取href或src",
+        "获取元素class",
+        "獲取元素屬性",
+        "讀取HTML屬性值",
+        "查詢DOM屬性",
+        "get element attribute",
+        "read dom attribute",
+        "extract html attribute",
+        "query href src",
+        "要素の属性取得",
+        "HTML属性値取得",
+        "DOMプロパティ読み取り",
+        "요소 속성 가져오기",
+        "HTML 속성값 읽기",
+        "DOM 속성 조회",
+        "Element-Attribut abrufen",
+        "HTML-Attribut lesen",
+        "obtenir attribut d'élément",
+        "lire attribut HTML"
+      ]
     },
     {
       "tag": "WebElementClear",
@@ -315,11 +153,37 @@
       "fields": [
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "目标元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素设置"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "清空输入框",
+        "清除文本框内容",
+        "清空表单域",
+        "清空HTML输入",
+        "清空輸入框",
+        "清除文本框內容",
+        "清空表單域",
+        "clear input element",
+        "clear textfield",
+        "empty form field",
+        "reset input value",
+        "入力欄クリア",
+        "テキストボックスクリア",
+        "フォーム初期化",
+        "입력 필드 지우기",
+        "텍스트 상자 내용 삭제",
+        "폼 필드 초기화",
+        "Eingabefeld löschen",
+        "Textfeld leeren",
+        "effacer champ de saisie",
+        "vider zone de texte"
+      ]
     },
     {
       "tag": "WebElementClick",
@@ -335,11 +199,39 @@
       "fields": [
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "目标元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素设置"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "点击网页元素",
+        "点击按钮",
+        "点击链接",
+        "点击复选框",
+        "触发点击事件",
+        "點擊網頁元素",
+        "點擊按鈕",
+        "點擊鏈接",
+        "點擊核取方塊",
+        "click web element",
+        "click button link",
+        "trigger element click",
+        "press web button",
+        "Web要素クリック",
+        "ボタンクリック",
+        "リンクをクリック",
+        "웹 요소 클릭",
+        "버튼 클릭",
+        "링크 누르기",
+        "Web-Element klicken",
+        "Schaltfläche anklicken",
+        "cliquer élément web",
+        "cliquer sur un bouton"
+      ]
     },
     {
       "tag": "WebElementSelected",
@@ -356,11 +248,37 @@
       "fields": [
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "目标元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素设置"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "判断元素是否选中",
+        "检查复选框状态",
+        "检查单选框勾选",
+        "单选框已选判断",
+        "判斷元素是否選中",
+        "檢查核取方塊狀態",
+        "檢查單選框勾選",
+        "check element selected",
+        "is checkbox checked",
+        "radio button state",
+        "verify element checked",
+        "要素の選択状態確認",
+        "チェックボックス確認",
+        "ラジオボタン選択確認",
+        "요소 선택 여부 확인",
+        "체크박스 상태 확인",
+        "라디오 버튼 선택 검사",
+        "Element ausgewählt prüfen",
+        "Checkbox-Status prüfen",
+        "vérifier élément sélectionné",
+        "état case à cocher"
+      ]
     },
     {
       "tag": "WebElementSendKey",
@@ -376,24 +294,80 @@
       "fields": [
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "目标元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素设置"
         },
         {
           "name": "key",
-          "display_name": "key",
-          "intrinsic_type": "String"
+          "display_name": "按键代码",
+          "intrinsic_type": "Enum",
+          "default_type": "Enum",
+          "enum_type": "WebKeyCode",
+          "required": true,
+          "group": "按键输入",
+          "presets": [
+            "Enter",
+            "Tab",
+            "Escape",
+            "Backspace",
+            "Delete",
+            "ArrowDown",
+            "ArrowUp",
+            "ArrowLeft",
+            "ArrowRight",
+            "Home",
+            "End",
+            "PageUp",
+            "PageDown",
+            "Control",
+            "Shift",
+            "Alt",
+            "Meta"
+          ]
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "发送功能按键",
+        "发送回车键",
+        "发送退格删除",
+        "模拟Tab键换行",
+        "发送ESC按键",
+        "發送功能按鍵",
+        "發送Enter鍵",
+        "發送退格刪除",
+        "模擬Tab鍵換行",
+        "send key to element",
+        "press enter key",
+        "send backspace tab",
+        "keyboard shortcut on element",
+        "キー送信",
+        "Enterキー押下",
+        "Tabキー送信",
+        "バックスペース送信",
+        "요소에 키 전송",
+        "엔터 키 입력",
+        "백스페이스 전송",
+        "탭 키 누르기",
+        "Taste an Element senden",
+        "Enter-Taste drücken",
+        "Tabulator senden",
+        "envoyer touche à l'élément",
+        "appuyer sur Entrée",
+        "touche clavier web"
+      ]
     },
     {
       "tag": "WebElementSendText",
-      "display_name": "输入文本",
+      "display_name": "网页元素输入文本",
       "icon": "⌨️",
       "description": "向网页输入框中自动打字输入文本内容",
       "keywords": [
-        "输入文本",
+        "网页输入",
+        "网页元素输入",
         "web_send_text",
         "type_text",
         "input_text",
@@ -402,16 +376,47 @@
       "fields": [
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "目标元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素设置"
         },
         {
           "name": "value",
-          "display_name": "value",
-          "intrinsic_type": "String"
+          "display_name": "输入文本",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "文本内容"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "输入网页文本",
+        "表单填写文字",
+        "向文本框输入",
+        "网页打字输入",
+        "模拟键盘打字",
+        "輸入網頁文本",
+        "表單填寫文字",
+        "向文本框輸入",
+        "模擬鍵盤打字",
+        "send text to element",
+        "type text into input",
+        "fill form field",
+        "web keyboard typing",
+        "Web要素へテキスト入力",
+        "フォーム入力",
+        "文字列送信",
+        "웹 요소 텍스트 입력",
+        "폼 텍스트 채우기",
+        "텍스트 상자 입력",
+        "Text in Element eingeben",
+        "Formularfeld ausfüllen",
+        "saisir texte dans l'élément",
+        "remplir formulaire web"
+      ]
     },
     {
       "tag": "WebElementSubmit",
@@ -427,11 +432,35 @@
       "fields": [
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "目标表单元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素设置"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "提交表单",
+        "触发表单提交",
+        "提交流单数据",
+        "提交Form表单",
+        "提交表單",
+        "觸發表單提交",
+        "提交Form表單",
+        "submit form element",
+        "trigger form submit",
+        "post web form",
+        "submit input",
+        "フォーム送信",
+        "Webフォーム送信実行",
+        "폼 제출",
+        "웹 폼 데이터 전송",
+        "Formular absenden",
+        "Formularelement übermitteln",
+        "soumettre formulaire",
+        "envoyer formulaire web"
+      ]
     },
     {
       "tag": "WebExecute",
@@ -448,16 +477,42 @@
       "fields": [
         {
           "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
           "name": "value",
-          "display_name": "value",
-          "intrinsic_type": "String"
+          "display_name": "JS 代码",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "脚本源码"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "执行JavaScript代码",
+        "执行网页脚本",
+        "运行JS脚本",
+        "注入JavaScript",
+        "页面脚本求值",
+        "執行JavaScript代碼",
+        "執行網頁腳本",
+        "execute javascript",
+        "run js script",
+        "inject javascript code",
+        "eval web script",
+        "JavaScript実行",
+        "Webスクリプト実行",
+        "자바스크립트 실행",
+        "웹 JS 스크립트 실행",
+        "JavaScript ausführen",
+        "Web-Skript ausführen",
+        "exécuter JavaScript",
+        "lancer script web"
+      ]
     },
     {
       "tag": "WebExtractTable",
@@ -474,36 +529,42 @@
       "fields": [
         {
           "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "表格元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "目标表格"
         }
       ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebFocusDefaultFrame",
-      "display_name": "返回主框架",
-      "icon": "🏠",
-      "description": "从嵌套的 iframe 框架中退出，回到网页最外层主体页面",
-      "keywords": [
-        "返回主框架",
-        "web_default_frame",
-        "top_frame",
-        "exit_iframe"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "提取网页表格",
+        "抓取HTML表格数据",
+        "导出网页表格为表格对象",
+        "解析table元素",
+        "表格数据采集",
+        "提取網頁表格",
+        "抓取HTML表格數據",
+        "extract web table",
+        "scrape html table",
+        "parse table element",
+        "get tabular web data",
+        "Webテーブル抽出",
+        "HTMLテーブルデータ収集",
+        "웹 표 추출",
+        "HTML 테이블 데이터 스크래핑",
+        "Web-Tabelle extrahieren",
+        "HTML-Tabelle auslesen",
+        "extraire tableau web",
+        "récupérer tableau HTML"
+      ]
     },
     {
       "tag": "WebGetElement",
@@ -522,21 +583,67 @@
       "fields": [
         {
           "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "选择器/表达式",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "元素定位"
         },
         {
           "name": "by",
-          "display_name": "by",
-          "intrinsic_type": "String"
+          "display_name": "定位方式",
+          "intrinsic_type": "Enum",
+          "default_type": "Enum",
+          "enum_type": "WebLocatorBy",
+          "required": true,
+          "group": "元素定位",
+          "presets": [
+            "auto",
+            "css",
+            "xpath",
+            "id",
+            "name",
+            "tag_name",
+            "class_name",
+            "text"
+          ]
         }
       ],
-      "output_type": "string"
+      "output_type": "WebElement",
+      "aliases": [
+        "获取网页元素",
+        "查找DOM元素",
+        "定位网页元素",
+        "通过XPath查找元素",
+        "通过CSS查找元素",
+        "獲取網頁元素",
+        "尋找DOM元素",
+        "定位網頁元素",
+        "通過XPath查找元素",
+        "get web element",
+        "find dom element",
+        "locate element by xpath css",
+        "inspect element",
+        "Web要素取得",
+        "DOM要素検索",
+        "XPath/CSSセレクタによる要素特定",
+        "웹 요소 찾기",
+        "DOM 요소 가져오기",
+        "XPath/CSS 선택자 검색",
+        "Web-Element finden",
+        "DOM-Element suchen",
+        "Element nach XPath/CSS lokalisieren",
+        "obtenir élément web",
+        "trouver élément DOM",
+        "localiser par XPath ou CSS"
+      ]
     },
     {
       "tag": "WebHandleDialog",
@@ -554,21 +661,52 @@
       "fields": [
         {
           "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
           "name": "accept",
-          "display_name": "accept",
-          "intrinsic_type": "String"
+          "display_name": "确认/取消",
+          "intrinsic_type": "Boolean",
+          "default_type": "Boolean",
+          "group": "弹窗响应",
+          "presets": [
+            "true",
+            "false"
+          ]
         },
         {
           "name": "prompt_text",
-          "display_name": "prompt_text",
-          "intrinsic_type": "String"
+          "display_name": "Prompt 填入文本",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "弹窗响应"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "处理弹窗警告框",
+        "确认Alert弹窗",
+        "取消Confirm弹窗",
+        "向Prompt弹窗输入",
+        "获取弹窗文本",
+        "處理彈窗警告框",
+        "確認Alert彈窗",
+        "handle web dialog alert",
+        "accept alert confirm",
+        "dismiss popup prompt",
+        "get alert text",
+        "ダイアログ処理",
+        "アラートダイアログ承認",
+        "웹 다이얼로그 처리",
+        "알림창 확인",
+        "Dialoge behandeln",
+        "Web-Alert bestätigen",
+        "gérer boîte de dialogue",
+        "accepter alerte web"
+      ]
     },
     {
       "tag": "WebOpen",
@@ -587,26 +725,85 @@
       "fields": [
         {
           "name": "url",
-          "display_name": "url",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "user_data_folder",
-          "display_name": "user_data_folder",
-          "intrinsic_type": "FolderPicker"
-        },
-        {
-          "name": "profile_directory",
-          "display_name": "profile_directory",
-          "intrinsic_type": "FilePicker"
+          "display_name": "目标网址 (URL)",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "打开网址"
         },
         {
           "name": "browser",
-          "display_name": "browser",
-          "intrinsic_type": "String"
+          "display_name": "浏览器类型",
+          "intrinsic_type": "Enum",
+          "default_type": "Enum",
+          "enum_type": "WebBrowserType",
+          "group": "环境配置",
+          "presets": [
+            "Chrome",
+            "Edge"
+          ]
+        },
+        {
+          "name": "close_policy",
+          "display_name": "退出关闭策略",
+          "intrinsic_type": "Enum",
+          "default_type": "Enum",
+          "enum_type": "WebClosePolicy",
+          "group": "环境配置",
+          "presets": [
+            "keep",
+            "close_if_launched",
+            "close_tab",
+            "always"
+          ]
+        },
+        {
+          "name": "user_data_folder",
+          "display_name": "用户配置目录",
+          "intrinsic_type": "FolderPicker",
+          "default_type": "Path",
+          "group": "高级配置",
+          "is_advanced": true
+        },
+        {
+          "name": "profile_directory",
+          "display_name": "Profile 目录",
+          "intrinsic_type": "Path",
+          "default_type": "Path",
+          "group": "高级配置",
+          "is_advanced": true
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "打开网页",
+        "打开网址",
+        "访问网页",
+        "浏览器访问",
+        "开启网站",
+        "開啟網址",
+        "瀏覽網頁",
+        "開啟瀏覽器",
+        "訪問網站",
+        "開啟網站",
+        "open url",
+        "browse webpage",
+        "visit website",
+        "open browser",
+        "navigate to site",
+        "URLを開く",
+        "ブラウザで開く",
+        "ウェブサイト訪問",
+        "URL 열기",
+        "웹페이지 방문",
+        "브라우저 열기",
+        "webseite öffnen",
+        "url aufrufen",
+        "im browser öffnen",
+        "ouvrir l'url",
+        "visiter le site web",
+        "lancer le navigateur"
+      ]
     },
     {
       "tag": "WebScreenshot",
@@ -623,11 +820,37 @@
       "fields": [
         {
           "name": "source",
-          "display_name": "source",
-          "intrinsic_type": "String"
+          "display_name": "截图目标元素/页面",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "截图规则"
         }
       ],
-      "output_type": "string"
+      "output_type": "Image",
+      "aliases": [
+        "网页截图",
+        "页面快照",
+        "网页截屏",
+        "元素截图",
+        "網頁截圖",
+        "畫面擷圖",
+        "網頁快照",
+        "元素擷圖",
+        "web screenshot",
+        "page screenshot",
+        "capture webpage",
+        "screenshot element",
+        "画面キャプチャ",
+        "Webスクリーンショット",
+        "ページキャプチャ",
+        "웹 스크린샷",
+        "화면 캡처",
+        "페이지 스크린샷",
+        "bildschirmfoto der webseite",
+        "webseiten-screenshot",
+        "capture d'écran web",
+        "capture de page web"
+      ]
     },
     {
       "tag": "WebSwitchTab",
@@ -644,41 +867,42 @@
       "fields": [
         {
           "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
           "name": "title_or_url",
-          "display_name": "title_or_url",
-          "intrinsic_type": "String"
+          "display_name": "标签页标题或 URL",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "切换目标"
         }
       ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebSwitchToFrame",
-      "display_name": "切换到框架",
-      "icon": "🔲",
-      "description": "切换进入网页中嵌入的 iframe 子页面框架中",
-      "keywords": [
-        "切换框架",
-        "web_switch_frame",
-        "switch_iframe",
-        "enter_frame"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "value",
-          "display_name": "value",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "切换网页标签页",
+        "切换浏览器窗口",
+        "激活标签页",
+        "按标题切标签",
+        "管理浏览器标签",
+        "切換網頁標籤頁",
+        "切換瀏覽器視窗",
+        "switch browser tab",
+        "switch web window",
+        "activate tab by title url",
+        "select tab",
+        "ブラウザタブ切り替え",
+        "ウィンドウ切り替え",
+        "브라우저 탭 전환",
+        "웹 창 전환",
+        "Browser-Tab wechseln",
+        "Webfenster umschalten",
+        "changer d'onglet web",
+        "basculer fenêtre navigateur"
+      ]
     },
     {
       "tag": "WebUploadFile",
@@ -694,271 +918,397 @@
       "fields": [
         {
           "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
+          "display_name": "上传按钮元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "上传目标"
         },
         {
           "name": "file_path",
-          "display_name": "file_path",
-          "intrinsic_type": "FilePicker"
+          "display_name": "文件路径",
+          "intrinsic_type": "Path",
+          "default_type": "Path",
+          "required": true,
+          "group": "上传目标"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "网页上传文件",
+        "表单文件选择",
+        "上传本地文件到网页",
+        "设置file输入框路径",
+        "自动传附件",
+        "網頁上傳文件",
+        "表單文件選擇",
+        "upload file to web",
+        "set file input path",
+        "web file upload form",
+        "attach local file",
+        "ファイルアップロード",
+        "Webフォームファイル添付",
+        "웹 파일 업로드",
+        "폼 파일 첨부",
+        "Datei hochladen Web",
+        "Formular-Datei anhängen",
+        "téléverser fichier web",
+        "joindre fichier formulaire"
+      ]
     },
     {
-      "tag": "WebWaitAlert",
-      "display_name": "等待弹窗",
+      "tag": "WebWait",
+      "display_name": "等待网页条件",
       "icon": "⏳",
-      "description": "等待网页弹出提示弹窗出现后再继续",
+      "description": "统一等待网页元素就绪、状态变更、标题匹配或弹窗出现",
       "keywords": [
-        "等待弹窗",
-        "web_wait_alert",
-        "wait_dialog",
-        "alert_present"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "timeout",
-          "display_name": "timeout",
-          "intrinsic_type": "TimePicker"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebWaitClickable",
-      "display_name": "等待元素可点击",
-      "icon": "⏳",
-      "description": "等待网页上的某个按钮变为可点击状态",
-      "keywords": [
-        "等待可点击",
-        "web_wait_clickable",
-        "wait_clickable",
-        "wait_enabled"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "timeout",
-          "display_name": "timeout",
-          "intrinsic_type": "TimePicker"
-        },
-        {
-          "name": "by",
-          "display_name": "by",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebWaitFrameAvailable",
-      "display_name": "等待框架可用",
-      "icon": "⏳",
-      "description": "等待嵌入的 iframe 框架加载完成并自动进入",
-      "keywords": [
-        "等待框架",
-        "web_wait_frame",
-        "wait_iframe",
-        "frame_available"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "timeout",
-          "display_name": "timeout",
-          "intrinsic_type": "TimePicker"
-        },
-        {
-          "name": "by",
-          "display_name": "by",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebWaitPresence",
-      "display_name": "等待元素呈现",
-      "icon": "⏳",
-      "description": "等待指定的网页元素在页面中加载出来",
-      "keywords": [
-        "等待呈现",
-        "web_wait_presence",
+        "等待",
+        "等待元素",
+        "web_wait",
+        "wait_condition",
         "wait_element",
-        "presence",
-        "wait_dom"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "timeout",
-          "display_name": "timeout",
-          "intrinsic_type": "TimePicker"
-        },
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "by",
-          "display_name": "by",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "mode",
-          "display_name": "mode",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebWaitTitle",
-      "display_name": "等待标题",
-      "icon": "⏳",
-      "description": "等待浏览器标题包含指定文字",
-      "keywords": [
-        "等待标题",
-        "web_wait_title",
-        "match_title",
-        "title_contains"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "text",
-          "display_name": "text",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "timeout",
-          "display_name": "timeout",
-          "intrinsic_type": "TimePicker"
-        },
-        {
-          "name": "method",
-          "display_name": "method",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebWaitVisibilityByElement",
-      "display_name": "等待元素可见(元素)",
-      "icon": "⏳",
-      "description": "等待已找到的网页元素变为可见或隐藏",
-      "keywords": [
-        "等待可见",
-        "web_wait_visibility_element",
-        "wait_element_visible"
-      ],
-      "fields": [
-        {
-          "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "timeout",
-          "display_name": "timeout",
-          "intrinsic_type": "TimePicker"
-        },
-        {
-          "name": "visibility",
-          "display_name": "visibility",
-          "intrinsic_type": "String"
-        }
-      ],
-      "output_type": "string"
-    },
-    {
-      "tag": "WebWaitVisibilityByLocator",
-      "display_name": "等待元素可见(定位符)",
-      "icon": "⏳",
-      "description": "等待网页上的某个元素变为可见或隐藏状态",
-      "keywords": [
-        "等待可见",
-        "web_wait_visibility",
+        "等待网页条件",
         "wait_visible",
-        "locator_visible"
+        "wait_clickable"
       ],
       "fields": [
         {
           "name": "driver",
-          "display_name": "driver",
-          "intrinsic_type": "String"
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
+        },
+        {
+          "name": "condition",
+          "display_name": "等待条件",
+          "intrinsic_type": "Enum",
+          "default_type": "Enum",
+          "enum_type": "WebWaitCondition",
+          "required": true,
+          "group": "等待规则",
+          "presets": [
+            "Clickable",
+            "Visible",
+            "Hidden",
+            "Presence",
+            "Title",
+            "Alert",
+            "Frame"
+          ]
+        },
+        {
+          "name": "target",
+          "display_name": "目标元素/表达式",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "等待规则"
+        },
+        {
+          "name": "timeout_ms",
+          "display_name": "超时时间(毫秒)",
+          "intrinsic_type": "Integer",
+          "default_type": "Number",
+          "group": "等待规则"
+        }
+      ],
+      "output_type": "string",
+      "aliases": [
+        "等待网页元素",
+        "等待元素可见",
+        "等待元素可点击",
+        "等待弹窗",
+        "等待页面加载",
+        "等待網頁元素",
+        "等待元素可點擊",
+        "等待元素可見",
+        "wait web element",
+        "wait condition",
+        "wait element clickable",
+        "wait element visible",
+        "wait alert",
+        "Web要素待機",
+        "クリック可能待機",
+        "可視状態待機",
+        "웹 요소 대기",
+        "클릭 가능 대기",
+        "표시 대기",
+        "Warten auf Web-Element",
+        "Bedingung abwarten",
+        "Element klickbar abwarten",
+        "attendre élément web",
+        "attendre condition",
+        "attendre élément cliquable"
+      ]
+    },
+    {
+      "tag": "WebSwitchFrame",
+      "display_name": "切换网页框架",
+      "icon": "🖼️",
+      "description": "切换操作上下文至指定的 iframe 子框架或返回顶层主文档",
+      "keywords": [
+        "切换iframe",
+        "切出iframe",
+        "web_switch_frame",
+        "switch_to_frame",
+        "exit_frame",
+        "切换框架",
+        "switch_iframe",
+        "default_frame",
+        "top_frame",
+        "enter_frame",
+        "exit_iframe"
+      ],
+      "fields": [
+        {
+          "name": "driver",
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
+        },
+        {
+          "name": "frame",
+          "display_name": "IFrame 元素或索引",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "框架选择",
+          "presets": [
+            "default",
+            "top",
+            "0"
+          ]
+        }
+      ],
+      "output_type": "string",
+      "aliases": [
+        "切换网页框架",
+        "进入iframe",
+        "退出iframe",
+        "返回主框架",
+        "跳转子框架",
+        "切換網頁框架",
+        "進入iframe",
+        "switch web frame",
+        "switch to iframe",
+        "exit to main frame",
+        "focus default frame",
+        "フレーム切り替え",
+        "iframe切り替え",
+        "メインフレーム復帰",
+        "프레임 전환",
+        "iframe 전환",
+        "기본 프레임 복귀",
+        "Web-Frame wechseln",
+        "zu iframe wechseln",
+        "Hauptframe fokussieren",
+        "changer de frame web",
+        "basculer vers iframe",
+        "revenir frame principal"
+      ]
+    },
+    {
+      "tag": "WebDragDrop",
+      "display_name": "网页拖拽/滑块拖动",
+      "icon": "🎯",
+      "description": "拖拽网页元素到目标位置或按指定的水平/垂直像素偏移量滑动",
+      "keywords": [
+        "网页拖拽",
+        "滑块拖动",
+        "web_drag_drop",
+        "drag_and_drop",
+        "slide_offset",
+        "slider_drag",
+        "drag_element",
+        "drop_target"
+      ],
+      "fields": [
+        {
+          "name": "driver",
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
+        },
+        {
+          "name": "source",
+          "display_name": "拖拽源元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "拖拽配置"
+        },
+        {
+          "name": "target",
+          "display_name": "目标释放元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "拖拽配置"
+        },
+        {
+          "name": "offset_x",
+          "display_name": "水平偏移 X",
+          "intrinsic_type": "Integer",
+          "default_type": "Number",
+          "group": "像素偏移"
+        },
+        {
+          "name": "offset_y",
+          "display_name": "垂直偏移 Y",
+          "intrinsic_type": "Integer",
+          "default_type": "Number",
+          "group": "像素偏移"
+        }
+      ],
+      "output_type": "string",
+      "aliases": [
+        "网页拖拽",
+        "滑块拖动",
+        "元素拖放",
+        "拖动到目标",
+        "按偏移拖动",
+        "網頁拖拽",
+        "滑塊拖動",
+        "拖動到目標",
+        "drag and drop web",
+        "slider drag",
+        "drag to target",
+        "drag by offset",
+        "ドラッグアンドドロップ",
+        "スライダードラッグ",
+        "要素ドラッグ",
+        "드래그 앤 드롭",
+        "슬라이더 드래그",
+        "요소 끌어서 놓기",
+        "Ziehen und Ablegen",
+        "Schieberegler ziehen",
+        "Element ziehen",
+        "glisser-déposer web",
+        "glisser le curseur",
+        "glisser vers la cible"
+      ]
+    },
+    {
+      "tag": "WebHover",
+      "display_name": "鼠标悬停",
+      "icon": "👆",
+      "description": "将鼠标指针悬停在指定网页元素上方，触发浮层菜单或下拉提示",
+      "keywords": [
+        "鼠标悬停",
+        "悬浮",
+        "web_hover",
+        "mouse_hover",
+        "move_to_element",
+        "hover",
+        "mouse_over"
+      ],
+      "fields": [
+        {
+          "name": "driver",
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
         },
         {
           "name": "element",
-          "display_name": "element",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "timeout",
-          "display_name": "timeout",
-          "intrinsic_type": "TimePicker"
-        },
-        {
-          "name": "by",
-          "display_name": "by",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "visibility",
-          "display_name": "visibility",
-          "intrinsic_type": "String"
-        },
-        {
-          "name": "mode",
-          "display_name": "mode",
-          "intrinsic_type": "String"
+          "display_name": "悬停目标元素",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "悬停目标"
         }
       ],
-      "output_type": "string"
+      "output_type": "string",
+      "aliases": [
+        "鼠标悬停",
+        "光标移动至元素",
+        "悬停显示菜单",
+        "触发悬停",
+        "鼠標懸停",
+        "光標移動至元素",
+        "懸停顯示菜單",
+        "web hover",
+        "mouse over element",
+        "hover menu",
+        "move mouse to element",
+        "マウスホバー",
+        "要素へ移動",
+        "ホバーメニュー表示",
+        "마우스 오버",
+        "요소로 이동",
+        "호버 메뉴",
+        "Maus schweben",
+        "über Element bewegen",
+        "Hover-Effekt",
+        "survoler élément",
+        "déplacer la souris sur",
+        "effet de survol"
+      ]
+    },
+    {
+      "tag": "WebActionChains",
+      "display_name": "批量执行动作链",
+      "icon": "⛓️",
+      "description": "以批处理方式原子顺序执行复杂的鼠标与键盘连续动作步骤",
+      "keywords": [
+        "动作链批处理",
+        "连续手势",
+        "web_action_chains",
+        "batch_actions",
+        "complex_gestures",
+        "执行动作链",
+        "action_chains",
+        "gestures"
+      ],
+      "fields": [
+        {
+          "name": "driver",
+          "display_name": "浏览器句柄",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "group": "句柄配置"
+        },
+        {
+          "name": "steps",
+          "display_name": "动作链 JSON 步骤",
+          "intrinsic_type": "String",
+          "default_type": "String",
+          "required": true,
+          "group": "动作链"
+        }
+      ],
+      "output_type": "string",
+      "aliases": [
+        "执行动作链",
+        "批量网页手势",
+        "复杂动作组合",
+        "回放动作链",
+        "執行動作鏈",
+        "批量網頁手勢",
+        "複雜動作組合",
+        "perform action chains",
+        "execute web gestures",
+        "batch web actions",
+        "composite action steps",
+        "アクションチェーン実行",
+        "複合ジェスチャー実行",
+        "액션 체인 일괄 실행",
+        "웹 제스처 실행",
+        "Aktionskette ausführen",
+        "Web-Gesten ausführen",
+        "exécuter chaîne d'actions",
+        "gestes web par lots"
+      ]
     }
   ]
 }

@@ -1,4 +1,4 @@
-# 输入文本 (WebElementSendText)
+# 网页元素输入文本 (WebElementSendText)
 
 向指定网页输入控件或文本域填入给定的文本内容。
 

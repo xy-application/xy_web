@@ -3,195 +3,6 @@
   "description": "Provides automated Chrome/Edge navigation, element clicking, form filling, table extraction, dialog handling, and tab management",
   "group": "Web Automation",
   "actions": {
-    "WebActionChainsPerform": {
-      "display_name": "Perform Action Chains",
-      "description": "Execute a sequential chain of browser actions such as drag-and-drop, key combos, or gestures",
-      "keywords": [
-        "perform action chains",
-        "action chains",
-        "gesture",
-        "sequence"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser Driver",
-          "description": "Browser session or driver instance handle"
-        }
-      }
-    },
-    "WebActionClick": {
-      "display_name": "Action Chains: Click",
-      "description": "Add a mouse click step into the action sequence",
-      "keywords": [
-        "action click",
-        "chain click",
-        "mouse click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        }
-      }
-    },
-    "WebActionClickHold": {
-      "display_name": "Action Chains: Click & Hold",
-      "description": "Press and hold mouse button in the action sequence for drag or gestures",
-      "keywords": [
-        "click and hold",
-        "press and hold",
-        "mouse down"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        }
-      }
-    },
-    "WebActionDoubleClick": {
-      "display_name": "Action Chains: Double Click",
-      "description": "Add a mouse double click step into the action sequence",
-      "keywords": [
-        "action double click",
-        "chain double click",
-        "double click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        }
-      }
-    },
-    "WebActionDragDrop": {
-      "display_name": "Action Chains: Drag & Drop",
-      "description": "Drag a web element and drop it onto target position or element",
-      "keywords": [
-        "drag and drop",
-        "drag drop",
-        "slider drag",
-        "reorder"
-      ],
-      "fields": {
-        "source": {
-          "display_name": "Source Element / View",
-          "description": "Source element for dragging or viewport target for screenshot"
-        },
-        "target": {
-          "display_name": "Drop Target",
-          "description": "Target position or destination element for drop operation"
-        }
-      }
-    },
-    "WebActionKeyDown": {
-      "display_name": "Action Chains: Key Down",
-      "description": "Press and hold a modifier key like Ctrl, Shift, or Alt in the sequence",
-      "keywords": [
-        "key down",
-        "modifier key",
-        "hold key"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "key": {
-          "display_name": "Key Name",
-          "description": "Key code or modifier key name (e.g. Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionKeyUp": {
-      "display_name": "Action Chains: Key Up",
-      "description": "Release a previously held modifier key in the sequence",
-      "keywords": [
-        "key up",
-        "release key",
-        "unhold key"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "key": {
-          "display_name": "Key Name",
-          "description": "Key code or modifier key name (e.g. Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionMoveTo": {
-      "display_name": "Action Chains: Move To",
-      "description": "Move mouse cursor over a web element to simulate hovering",
-      "keywords": [
-        "move to",
-        "hover",
-        "mouse hover",
-        "move cursor"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "offset": {
-          "display_name": "Offset Coordinates",
-          "description": "Pixel offset relative to element top-left (x, y)"
-        }
-      }
-    },
-    "WebActionPause": {
-      "display_name": "Action Chains: Pause",
-      "description": "Pause execution for specified milliseconds to simulate natural user delay",
-      "keywords": [
-        "pause",
-        "action pause",
-        "delay ms",
-        "wait"
-      ],
-      "fields": {
-        "value": {
-          "display_name": "Value / Content",
-          "description": "Input text, JavaScript script body, wait time, or frame identifier"
-        }
-      }
-    },
-    "WebActionRelease": {
-      "display_name": "Action Chains: Release Mouse",
-      "description": "Release held mouse button to complete drag operation",
-      "keywords": [
-        "release mouse",
-        "mouse up",
-        "end drag"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        }
-      }
-    },
-    "WebActionSendText": {
-      "display_name": "Action Chains: Send Text",
-      "description": "Type a sequence of text characters in the action chain",
-      "keywords": [
-        "action send text",
-        "chain type text",
-        "action typing"
-      ],
-      "fields": {
-        "text": {
-          "display_name": "Text Content",
-          "description": "Text string to type or match against"
-        },
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        }
-      }
-    },
     "WebCookies": {
       "display_name": "Get Cookies",
       "description": "Retrieve browser cookies from the current page session",
@@ -238,7 +49,7 @@
     },
     "WebElementClear": {
       "display_name": "Clear Input",
-      "description": "Clear all existing text inside a web input field or textarea",
+      "description": "Clear all existing text inside a web input field or textarea (with 3s Auto-Wait retry)",
       "keywords": [
         "clear input",
         "clear text",
@@ -254,7 +65,7 @@
     },
     "WebElementClick": {
       "display_name": "Click Web Element",
-      "description": "Click on a web button, link, or clickable element",
+      "description": "Click on a web button, link, or element (with 3s Auto-Wait retry and human-like gesture)",
       "keywords": [
         "click element",
         "web click",
@@ -379,31 +190,16 @@
         }
       }
     },
-    "WebFocusDefaultFrame": {
-      "display_name": "Switch to Default Frame",
-      "description": "Exit nested iframe and switch focus back to top-level page",
-      "keywords": [
-        "default frame",
-        "exit iframe",
-        "top frame",
-        "main page"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser Driver",
-          "description": "Browser session or driver instance handle"
-        }
-      }
-    },
     "WebGetElement": {
       "display_name": "Find Web Element",
-      "description": "Locate and retrieve a web element using ID, CSS, or XPath locator",
+      "description": "Locate and retrieve a web element using ID, CSS, XPath, or Shadow DOM piercing selector (shadow= / pierce= / >>>)",
       "keywords": [
         "find element",
         "get element",
         "locator",
         "xpath",
-        "css selector"
+        "css selector",
+        "shadow dom"
       ],
       "fields": {
         "driver": {
@@ -416,7 +212,7 @@
         },
         "by": {
           "display_name": "Locator Strategy",
-          "description": "Element location strategy (e.g. id, css, xpath, name, tag_name)"
+          "description": "Element location strategy (e.g. id, css, xpath, name, shadow)"
         }
       }
     },
@@ -446,7 +242,7 @@
     },
     "WebOpen": {
       "display_name": "Open Webpage",
-      "description": "Navigate to specified URL or attach to existing browser instance",
+      "description": "Launch Chrome/Edge browser or attach to existing instance with CDP Stealth anti-detection",
       "keywords": [
         "open webpage",
         "browse url",
@@ -469,6 +265,10 @@
         "browser": {
           "display_name": "Browser Type",
           "description": "Browser type or executable name (e.g. Chrome, Edge, Firefox)"
+        },
+        "close_policy": {
+          "display_name": "Exit Close Policy",
+          "description": "Browser cleanup policy when workflow ends (keep, close_if_launched, close_tab, always)"
         }
       }
     },
@@ -508,26 +308,6 @@
         }
       }
     },
-    "WebSwitchToFrame": {
-      "display_name": "Switch to Frame",
-      "description": "Switch driver focus into a nested iframe or sub-frame",
-      "keywords": [
-        "switch frame",
-        "switch iframe",
-        "enter iframe",
-        "focus frame"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser Driver",
-          "description": "Browser session or driver instance handle"
-        },
-        "value": {
-          "display_name": "Value / Content",
-          "description": "Input text, JavaScript script body, wait time, or frame identifier"
-        }
-      }
-    },
     "WebUploadFile": {
       "display_name": "Upload File",
       "description": "Silently set local file path to web upload input to trigger file upload",
@@ -552,33 +332,98 @@
         }
       }
     },
-    "WebWaitAlert": {
-      "display_name": "Wait for Alert",
-      "description": "Wait until a JavaScript alert, confirm, or prompt dialog appears",
+    "WebWait": {
+      "display_name": "Wait Web Condition",
+      "description": "Unified wait for web element readiness, state changes, page title match, or alert dialogs",
       "keywords": [
-        "wait alert",
-        "wait dialog",
-        "alert present",
-        "expect alert"
+        "wait condition",
+        "wait element",
+        "web_wait",
+        "wait visible",
+        "wait clickable"
       ],
       "fields": {
         "driver": {
           "display_name": "Browser Driver",
           "description": "Browser session or driver instance handle"
         },
-        "timeout": {
-          "display_name": "Timeout (Seconds)",
-          "description": "Maximum timeout duration in seconds to wait for the condition"
+        "target": {
+          "display_name": "Target Element / Title",
+          "description": "Web element selector, reference, or expected page title text"
+        },
+        "condition": {
+          "display_name": "Wait Condition",
+          "description": "Wait condition: Clickable, Visible, Hidden, Presence, Title, Alert, Frame"
+        },
+        "timeout_ms": {
+          "display_name": "Timeout (Milliseconds)",
+          "description": "Maximum timeout in milliseconds to wait for the condition (default: 5000)"
         }
       }
     },
-    "WebWaitClickable": {
-      "display_name": "Wait Element Clickable",
-      "description": "Wait until target web element becomes visible and enabled to click",
+    "WebSwitchFrame": {
+      "display_name": "Switch Frame",
+      "description": "Switch context to specified iframe or return to default top-level document",
       "keywords": [
-        "wait clickable",
-        "wait element click",
-        "element enabled"
+        "switch iframe",
+        "exit iframe",
+        "web_switch_frame",
+        "switch_to_frame",
+        "default_content"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "Browser Driver",
+          "description": "Browser session or driver instance handle"
+        },
+        "frame": {
+          "display_name": "Target Frame",
+          "description": "iframe selector, index, or 'default' / 'top' to return to top frame"
+        }
+      }
+    },
+    "WebDragDrop": {
+      "display_name": "Drag & Drop",
+      "description": "Drag web element to another target element or slide by horizontal/vertical pixel offset",
+      "keywords": [
+        "drag and drop",
+        "slide element",
+        "web_drag_drop",
+        "drag slider",
+        "offset drag"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "Browser Driver",
+          "description": "Browser session or driver instance handle"
+        },
+        "source": {
+          "display_name": "Source Element",
+          "description": "Source element selector or handle to drag"
+        },
+        "target": {
+          "display_name": "Target Element (Optional)",
+          "description": "Target element selector or handle to drop onto"
+        },
+        "offset_x": {
+          "display_name": "Horizontal Offset (Pixels)",
+          "description": "Horizontal drag distance in pixels (for sliders)"
+        },
+        "offset_y": {
+          "display_name": "Vertical Offset (Pixels)",
+          "description": "Vertical drag distance in pixels"
+        }
+      }
+    },
+    "WebHover": {
+      "display_name": "Hover Element",
+      "description": "Hover mouse cursor over target web element to trigger flyout menus or tooltips",
+      "keywords": [
+        "mouse hover",
+        "hover element",
+        "web_hover",
+        "move to element",
+        "mouseover"
       ],
       "fields": {
         "driver": {
@@ -587,166 +432,28 @@
         },
         "element": {
           "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "timeout": {
-          "display_name": "Timeout (Seconds)",
-          "description": "Maximum timeout duration in seconds to wait for the condition"
-        },
-        "by": {
-          "display_name": "Locator Strategy",
-          "description": "Element location strategy (e.g. id, css, xpath, name, tag_name)"
+          "description": "Target element selector or handle"
         }
       }
     },
-    "WebWaitFrameAvailable": {
-      "display_name": "Wait Frame Available",
-      "description": "Wait until the nested iframe is available and switch to it",
+    "WebActionChains": {
+      "display_name": "Execute Action Chains",
+      "description": "Execute complex sequence of mouse and keyboard actions atomically in batch",
       "keywords": [
-        "wait frame",
-        "wait iframe",
-        "frame available",
-        "iframe ready"
+        "action chains",
+        "batch actions",
+        "web_action_chains",
+        "gesture sequence",
+        "atomic chain"
       ],
       "fields": {
         "driver": {
           "display_name": "Browser Driver",
           "description": "Browser session or driver instance handle"
         },
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "timeout": {
-          "display_name": "Timeout (Seconds)",
-          "description": "Maximum timeout duration in seconds to wait for the condition"
-        },
-        "by": {
-          "display_name": "Locator Strategy",
-          "description": "Element location strategy (e.g. id, css, xpath, name, tag_name)"
-        }
-      }
-    },
-    "WebWaitPresence": {
-      "display_name": "Wait Element Presence",
-      "description": "Wait until specified element is attached to DOM tree",
-      "keywords": [
-        "wait presence",
-        "element present",
-        "wait dom",
-        "element exists"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser Driver",
-          "description": "Browser session or driver instance handle"
-        },
-        "timeout": {
-          "display_name": "Timeout (Seconds)",
-          "description": "Maximum timeout duration in seconds to wait for the condition"
-        },
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "by": {
-          "display_name": "Locator Strategy",
-          "description": "Element location strategy (e.g. id, css, xpath, name, tag_name)"
-        },
-        "mode": {
-          "display_name": "Match Mode",
-          "description": "Match single or multiple elements: first or all"
-        }
-      }
-    },
-    "WebWaitTitle": {
-      "display_name": "Wait Page Title",
-      "description": "Wait until browser window title matches or contains expected text",
-      "keywords": [
-        "wait title",
-        "title contains",
-        "match title",
-        "page title"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser Driver",
-          "description": "Browser session or driver instance handle"
-        },
-        "text": {
-          "display_name": "Text Content",
-          "description": "Text string to type or match against"
-        },
-        "timeout": {
-          "display_name": "Timeout (Seconds)",
-          "description": "Maximum timeout duration in seconds to wait for the condition"
-        },
-        "method": {
-          "display_name": "Match Method",
-          "description": "Title matching method: contains, exact, or regex"
-        }
-      }
-    },
-    "WebWaitVisibilityByElement": {
-      "display_name": "Wait Element Visibility",
-      "description": "Wait until given web element reference becomes visible or hidden",
-      "keywords": [
-        "wait visibility",
-        "element visible",
-        "element hidden",
-        "wait display"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser Driver",
-          "description": "Browser session or driver instance handle"
-        },
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "timeout": {
-          "display_name": "Timeout (Seconds)",
-          "description": "Maximum timeout duration in seconds to wait for the condition"
-        },
-        "visibility": {
-          "display_name": "Expected Visibility",
-          "description": "Expected visibility state: visible or hidden"
-        }
-      }
-    },
-    "WebWaitVisibilityByLocator": {
-      "display_name": "Wait Visibility by Locator",
-      "description": "Wait until element matching locator becomes visible or hidden",
-      "keywords": [
-        "wait locator visible",
-        "visibility by locator",
-        "wait element display"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser Driver",
-          "description": "Browser session or driver instance handle"
-        },
-        "element": {
-          "display_name": "Target Element",
-          "description": "Web element handle or selector matching expression"
-        },
-        "timeout": {
-          "display_name": "Timeout (Seconds)",
-          "description": "Maximum timeout duration in seconds to wait for the condition"
-        },
-        "by": {
-          "display_name": "Locator Strategy",
-          "description": "Element location strategy (e.g. id, css, xpath, name, tag_name)"
-        },
-        "visibility": {
-          "display_name": "Expected Visibility",
-          "description": "Expected visibility state: visible or hidden"
-        },
-        "mode": {
-          "display_name": "Match Mode",
-          "description": "Match single or multiple elements: first or all"
+        "steps": {
+          "display_name": "Action Steps (JSON)",
+          "description": "JSON array of sequential action step objects"
         }
       }
     }

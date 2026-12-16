@@ -3,195 +3,6 @@
   "description": "提供自動開啟 Chrome/Edge 瀏覽器、點擊網頁元素、自動填寫表單、擷取網頁表格、處理彈窗與多分頁管理等功能",
   "group": "網頁自動化",
   "actions": {
-    "WebActionChainsPerform": {
-      "display_name": "執行動作鏈",
-      "description": "按順序一次性執行滑動、按住拖曳或快捷鍵等一系列連續網頁操作",
-      "keywords": [
-        "執行動作鏈",
-        "web_action_perform",
-        "chains_perform",
-        "gesture_perform"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
-        }
-      }
-    },
-    "WebActionClick": {
-      "display_name": "動作鏈.點擊",
-      "description": "在連續動作中新增一次滑鼠點擊操作",
-      "keywords": [
-        "動作鏈點擊",
-        "web_action_click",
-        "action_click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        }
-      }
-    },
-    "WebActionClickHold": {
-      "display_name": "動作鏈.按住滑鼠",
-      "description": "在連續動作中按住滑鼠左鍵不放，常用於拖曳或手勢操作",
-      "keywords": [
-        "動作鏈按住",
-        "web_action_click_hold",
-        "action_mouse_down"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        }
-      }
-    },
-    "WebActionDoubleClick": {
-      "display_name": "動作鏈.連點兩下",
-      "description": "在連續動作中新增一次滑鼠連點兩下操作",
-      "keywords": [
-        "動作鏈連點兩下",
-        "web_action_double_click",
-        "action_double_click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        }
-      }
-    },
-    "WebActionDragDrop": {
-      "display_name": "動作鏈.拖曳",
-      "description": "將網頁上的某個元素拖曳並放置到目標位置，常用於滑桿驗證碼或排序",
-      "keywords": [
-        "動作鏈拖曳",
-        "web_action_drag_drop",
-        "drag_and_drop",
-        "slider_drag"
-      ],
-      "fields": {
-        "source": {
-          "display_name": "來源元素/畫面來源",
-          "description": "拖曳操作的起始來源元素或截圖目標來源"
-        },
-        "target": {
-          "display_name": "放置目標",
-          "description": "拖曳放置的目標位置或目標元素"
-        }
-      }
-    },
-    "WebActionKeyDown": {
-      "display_name": "動作鏈.按下輔助按鍵",
-      "description": "在連續動作中按住某個鍵盤控制鍵 (如 Ctrl、Shift 或 Alt)",
-      "keywords": [
-        "動作鏈按下輔助按鍵",
-        "web_action_key_down",
-        "action_key_down"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "key": {
-          "display_name": "按鍵名稱",
-          "description": "鍵盤按鍵代碼或控制鍵名稱 (如 Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionKeyUp": {
-      "display_name": "動作鏈.釋放輔助按鍵",
-      "description": "在連續動作中放開之前按住的鍵盤控制鍵",
-      "keywords": [
-        "動作鏈釋放輔助按鍵",
-        "web_action_key_up",
-        "action_key_up"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "key": {
-          "display_name": "按鍵名稱",
-          "description": "鍵盤按鍵代碼或控制鍵名稱 (如 Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionMoveTo": {
-      "display_name": "動作鏈.移動滑鼠",
-      "description": "讓滑鼠游標平滑移動到指定網頁元素上方，模擬滑鼠懸停 (Hover) 效果",
-      "keywords": [
-        "動作鏈移動",
-        "web_action_move_to",
-        "hover",
-        "mouse_move"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "offset": {
-          "display_name": "偏移座標",
-          "description": "相對元素左上角的像素偏移量 (x, y)"
-        }
-      }
-    },
-    "WebActionPause": {
-      "display_name": "動作鏈.暫停",
-      "description": "在連續動作中暫停等待指定的毫秒時間，模擬真人操作停頓",
-      "keywords": [
-        "動作鏈暫停",
-        "web_action_pause",
-        "action_pause",
-        "pause_ms"
-      ],
-      "fields": {
-        "value": {
-          "display_name": "參數值/內容",
-          "description": "輸入文字、執行的JS指令碼、等待時間或框架名稱"
-        }
-      }
-    },
-    "WebActionRelease": {
-      "display_name": "動作鏈.釋放滑鼠",
-      "description": "在連續動作中放開滑鼠按鍵，結束拖曳操作",
-      "keywords": [
-        "動作鏈釋放",
-        "web_action_release",
-        "action_mouse_up"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        }
-      }
-    },
-    "WebActionSendText": {
-      "display_name": "動作鏈.輸入文字",
-      "description": "在連續動作中輸入一段指定的文字",
-      "keywords": [
-        "動作鏈輸入",
-        "web_action_send_text",
-        "action_send_text"
-      ],
-      "fields": {
-        "text": {
-          "display_name": "文字內容",
-          "description": "要輸入或比對的文字內容"
-        },
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        }
-      }
-    },
     "WebCookies": {
       "display_name": "取得Cookies",
       "description": "取得當前網頁的所有 Cookie 登入憑證資訊",
@@ -240,7 +51,7 @@
     },
     "WebElementClear": {
       "display_name": "清空輸入框",
-      "description": "清空網頁輸入框或文字區域中已有的文字內容",
+      "description": "清空網頁輸入框或文字區域中已有的文字內容 (支援 3 秒 Auto-Wait 自動重試)",
       "keywords": [
         "清空輸入框",
         "web_clear",
@@ -256,7 +67,7 @@
     },
     "WebElementClick": {
       "display_name": "點擊網頁元素",
-      "description": "自動點擊網頁上的按鈕、連結或選項元素",
+      "description": "自動等待元素處於可互動狀態並觸發點擊 (支援 3 秒 Auto-Wait 自動重試與擬人手勢)",
       "keywords": [
         "點擊元素",
         "web_click",
@@ -308,10 +119,11 @@
       }
     },
     "WebElementSendText": {
-      "display_name": "輸入文字",
+      "display_name": "網頁元素輸入文本",
       "description": "向網頁輸入框中自動打字輸入文字內容",
       "keywords": [
-        "輸入文字",
+        "網頁輸入",
+        "網頁元素輸入",
         "web_send_text",
         "type_text",
         "input_text",
@@ -385,25 +197,9 @@
         }
       }
     },
-    "WebFocusDefaultFrame": {
-      "display_name": "返回主框架",
-      "description": "從嵌套的 iframe 框架中退出，回到網頁最外層主體頁面",
-      "keywords": [
-        "返回主框架",
-        "web_default_frame",
-        "top_frame",
-        "exit_iframe"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
-        }
-      }
-    },
     "WebGetElement": {
       "display_name": "取得網頁元素",
-      "description": "使用文字、ID 或選取器定位並取得網頁上的特定按鈕或元素",
+      "description": "使用 CSS、XPath、ID 或 Shadow DOM 遞迴穿透選取器 (shadow= / pierce= / >>>) 定位並取得網頁元素",
       "keywords": [
         "取得網頁元素",
         "web_get_element",
@@ -423,7 +219,7 @@
         },
         "by": {
           "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
+          "description": "元素定位策略 (如 id, css, xpath, name, tag_name, shadow)"
         }
       }
     },
@@ -454,7 +250,7 @@
     },
     "WebOpen": {
       "display_name": "開啟網頁",
-      "description": "開啟指定的網址，或自動連線已開啟的瀏覽器",
+      "description": "啟動或接管 Chrome/Edge 瀏覽器，支援指定 Profile 目錄與 CDP Stealth 防檢測偽裝",
       "keywords": [
         "開啟網頁",
         "web_open",
@@ -480,6 +276,10 @@
         "browser": {
           "display_name": "瀏覽器類型",
           "description": "目標瀏覽器類型或可執行檔 (如 Chrome, Edge, Firefox)"
+        },
+        "close_policy": {
+          "display_name": "結束關閉策略",
+          "description": "流程結束時的瀏覽器關閉策略 (keep 保持開啟 / close_if_launched 僅關新啟瀏覽器 / close_tab 僅關分頁 / always 總是關閉)"
         }
       }
     },
@@ -519,26 +319,6 @@
         }
       }
     },
-    "WebSwitchToFrame": {
-      "display_name": "切換到框架",
-      "description": "切換進入網頁中內嵌的 iframe 子頁面框架中",
-      "keywords": [
-        "切換到框架",
-        "web_switch_frame",
-        "switch_iframe",
-        "enter_frame"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
-        },
-        "value": {
-          "display_name": "參數值/內容",
-          "description": "輸入文字、執行的JS指令碼、等待時間或框架名稱"
-        }
-      }
-    },
     "WebUploadFile": {
       "display_name": "靜默上傳檔案",
       "description": "自動向網頁的檔案上傳按鈕中填入本機檔案路徑，快速完成上傳",
@@ -563,203 +343,128 @@
         }
       }
     },
-    "WebWaitAlert": {
-      "display_name": "等待彈窗",
-      "description": "等待網頁快顯提示對話方塊出現後再繼續",
+    "WebWait": {
+      "display_name": "等待網頁條件",
+      "description": "統一等待網頁元素就緒、狀態變更、標題匹配或彈窗出現",
       "keywords": [
-        "等待彈窗",
-        "web_wait_alert",
-        "wait_dialog",
-        "alert_present"
+        "等待",
+        "等待元素",
+        "web_wait",
+        "wait_condition",
+        "wait_element"
       ],
       "fields": {
         "driver": {
           "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
+          "description": "瀏覽器會話或驅動對象"
         },
-        "timeout": {
-          "display_name": "逾時時間 (秒)",
-          "description": "等待條件成立的最長逾時秒數"
+        "target": {
+          "display_name": "目標元素/標題",
+          "description": "網頁元素句柄、CSS/XPath選擇器或期望的網頁標題"
+        },
+        "condition": {
+          "display_name": "等待條件",
+          "description": "等待狀態條件: Clickable, Visible, Hidden, Presence, Title, Alert, Frame"
+        },
+        "timeout_ms": {
+          "display_name": "超時時間 (毫秒)",
+          "description": "等待條件成立的最長毫秒數 (預設 5000)"
         }
       }
     },
-    "WebWaitClickable": {
-      "display_name": "等待元素可點擊",
-      "description": "等待網頁上的某個按鈕變為可點擊狀態",
+    "WebSwitchFrame": {
+      "display_name": "切換網頁框架",
+      "description": "切換操作上下文至指定的 iframe 子框架或返回頂層主文檔",
       "keywords": [
-        "等待可點擊",
-        "web_wait_clickable",
-        "wait_clickable",
-        "wait_enabled"
+        "切換iframe",
+        "切出iframe",
+        "web_switch_frame",
+        "switch_to_frame",
+        "exit_frame"
       ],
       "fields": {
         "driver": {
           "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
+          "description": "瀏覽器會話或驅動對象"
+        },
+        "frame": {
+          "display_name": "目標框架",
+          "description": "iframe選擇器、索引或輸入 'default' / 'top' 返回主頁面"
+        }
+      }
+    },
+    "WebDragDrop": {
+      "display_name": "網頁拖拽/滑塊拖動",
+      "description": "拖拽網頁元素到目標位置或按指定的水平/垂直像素偏移量滑動",
+      "keywords": [
+        "網頁拖拽",
+        "滑塊拖動",
+        "web_drag_drop",
+        "drag_and_drop",
+        "slide_offset"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "瀏覽器驅動",
+          "description": "瀏覽器會話或驅動對象"
+        },
+        "source": {
+          "display_name": "源元素",
+          "description": "要拖拽的源元素句柄或選擇器"
+        },
+        "target": {
+          "display_name": "目標元素 (可選)",
+          "description": "放置的目標元素句柄或選擇器"
+        },
+        "offset_x": {
+          "display_name": "水平偏移 (像素)",
+          "description": "水平拖拽距離 (用於滑塊)"
+        },
+        "offset_y": {
+          "display_name": "垂直偏移 (像素)",
+          "description": "垂直拖拽距離"
+        }
+      }
+    },
+    "WebHover": {
+      "display_name": "鼠標懸停",
+      "description": "將鼠標指針懸停在指定網頁元素上方，觸發浮層菜單或下拉提示",
+      "keywords": [
+        "鼠標懸停",
+        "懸浮",
+        "web_hover",
+        "mouse_hover",
+        "move_to_element"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "瀏覽器驅動",
+          "description": "瀏覽器會話或驅動對象"
         },
         "element": {
           "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "timeout": {
-          "display_name": "逾時時間 (秒)",
-          "description": "等待條件成立的最長逾時秒數"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
+          "description": "網頁元素句柄或選擇器匹配表達式"
         }
       }
     },
-    "WebWaitFrameAvailable": {
-      "display_name": "等待框架可用",
-      "description": "等待內嵌的 iframe 框架載入完成並自動進入",
+    "WebActionChains": {
+      "display_name": "批量執行動作鏈",
+      "description": "以批處理方式原子順序執行複雜的鼠標與鍵盤連續動作步驟",
       "keywords": [
-        "等待框架",
-        "web_wait_frame",
-        "wait_iframe",
-        "frame_available"
+        "動作鏈批處理",
+        "連續手勢",
+        "web_action_chains",
+        "batch_actions",
+        "complex_gestures"
       ],
       "fields": {
         "driver": {
           "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
+          "description": "瀏覽器會話或驅動對象"
         },
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "timeout": {
-          "display_name": "逾時時間 (秒)",
-          "description": "等待條件成立的最長逾時秒數"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
-        }
-      }
-    },
-    "WebWaitPresence": {
-      "display_name": "等待元素呈現",
-      "description": "等待指定的網頁元素在頁面中載入出來",
-      "keywords": [
-        "等待呈現",
-        "web_wait_presence",
-        "wait_element",
-        "presence",
-        "wait_dom"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
-        },
-        "timeout": {
-          "display_name": "逾時時間 (秒)",
-          "description": "等待條件成立的最長逾時秒數"
-        },
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
-        },
-        "mode": {
-          "display_name": "比對模式",
-          "description": "比對單個還是全部元素: first (首個) 或 all (全部)"
-        }
-      }
-    },
-    "WebWaitTitle": {
-      "display_name": "等待標題",
-      "description": "等待瀏覽器標題包含指定文字",
-      "keywords": [
-        "等待標題",
-        "web_wait_title",
-        "match_title",
-        "title_contains"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
-        },
-        "text": {
-          "display_name": "文字內容",
-          "description": "要輸入或比對的文字內容"
-        },
-        "timeout": {
-          "display_name": "逾時時間 (秒)",
-          "description": "等待條件成立的最長逾時秒數"
-        },
-        "method": {
-          "display_name": "比對方式",
-          "description": "標題比對方式: contains (包含), exact (精確比對), regex (正則比對)"
-        }
-      }
-    },
-    "WebWaitVisibilityByElement": {
-      "display_name": "等待元素可見(元素)",
-      "description": "等待已找到的網頁元素變為可見或隱藏",
-      "keywords": [
-        "等待可見",
-        "web_wait_visibility_element",
-        "wait_element_visible"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
-        },
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "timeout": {
-          "display_name": "逾時時間 (秒)",
-          "description": "等待條件成立的最長逾時秒數"
-        },
-        "visibility": {
-          "display_name": "可見性期望",
-          "description": "期望的可見狀態: visible (可見) 或 hidden (隱藏)"
-        }
-      }
-    },
-    "WebWaitVisibilityByLocator": {
-      "display_name": "等待元素可見(定位器)",
-      "description": "等待網頁上的某個元素變為可見或隱藏狀態",
-      "keywords": [
-        "等待可見",
-        "web_wait_visibility",
-        "wait_visible",
-        "locator_visible"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "瀏覽器驅動",
-          "description": "瀏覽器工作階段或驅動程式物件"
-        },
-        "element": {
-          "display_name": "目標元素",
-          "description": "網頁元素控制代碼或選取器比對表示式"
-        },
-        "timeout": {
-          "display_name": "逾時時間 (秒)",
-          "description": "等待條件成立的最長逾時秒數"
-        },
-        "by": {
-          "display_name": "定位策略",
-          "description": "元素定位策略 (如 id, css, xpath, name, tag_name)"
-        },
-        "visibility": {
-          "display_name": "可見性期望",
-          "description": "期望的可見狀態: visible (可見) 或 hidden (隱藏)"
-        },
-        "mode": {
-          "display_name": "比對模式",
-          "description": "比對單個還是全部元素: first (首個) 或 all (全部)"
+        "steps": {
+          "display_name": "動作步驟列表",
+          "description": "包含順序動作指令對象的 JSON 數組"
         }
       }
     }

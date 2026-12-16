@@ -3,191 +3,6 @@
   "description": "Bietet automatische Navigation in Chrome/Edge, Klicks auf Webelemente, Formularausfüllung, Tabellenextraktion, Dialogbehandlung und Tab-Verwaltung",
   "group": "Web-Automatisierung",
   "actions": {
-    "WebActionChainsPerform": {
-      "display_name": "Aktionskette ausführen",
-      "description": "Führt eine Reihe aufeinanderfolgender Browseraktionen wie Drag & Drop oder Tastenkombinationen aus",
-      "keywords": [
-        "aktionskette",
-        "action chains",
-        "gesten",
-        "sequenz"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
-        }
-      }
-    },
-    "WebActionClick": {
-      "display_name": "Aktionskette: Klicken",
-      "description": "Fügt der Aktionskette einen Mausklick hinzu",
-      "keywords": [
-        "aktionskette klick",
-        "chain click",
-        "mausklick"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        }
-      }
-    },
-    "WebActionClickHold": {
-      "display_name": "Aktionskette: Maus gedrückt halten",
-      "description": "Hält die linke Maustaste für Ziehvorgänge gedrückt",
-      "keywords": [
-        "maus gedrückt halten",
-        "click and hold",
-        "taste halten"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        }
-      }
-    },
-    "WebActionDoubleClick": {
-      "display_name": "Aktionskette: Doppelklick",
-      "description": "Fügt der Aktionskette einen Doppelklick hinzu",
-      "keywords": [
-        "doppelklick",
-        "chain double click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        }
-      }
-    },
-    "WebActionDragDrop": {
-      "display_name": "Aktionskette: Drag & Drop",
-      "description": "Zieht ein Web-Element und legt es auf dem Ziel ab",
-      "keywords": [
-        "drag and drop",
-        "ziehen und ablegen",
-        "schieberegler"
-      ],
-      "fields": {
-        "source": {
-          "display_name": "Quell-Element / Bildquelle",
-          "description": "Ausgangselement für Drag-Vorgang oder Screenshot-Quelle"
-        },
-        "target": {
-          "display_name": "Ablageziel",
-          "description": "Zielposition oder Zielelement für den Ablegevorgang"
-        }
-      }
-    },
-    "WebActionKeyDown": {
-      "display_name": "Aktionskette: Taste drücken",
-      "description": "Hält eine Zusatztaste wie Strg, Umschalt oder Alt gedrückt",
-      "keywords": [
-        "taste drücken",
-        "key down",
-        "modifikatortaste"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "key": {
-          "display_name": "Tastenname",
-          "description": "Tastencode oder Modifikatortaste (z. B. Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionKeyUp": {
-      "display_name": "Aktionskette: Taste loslassen",
-      "description": "Lässt eine zuvor gedrückte Taste wieder los",
-      "keywords": [
-        "taste loslassen",
-        "key up",
-        "taste freigeben"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "key": {
-          "display_name": "Tastenname",
-          "description": "Tastencode oder Modifikatortaste (z. B. Enter, Shift, Control)"
-        }
-      }
-    },
-    "WebActionMoveTo": {
-      "display_name": "Aktionskette: Maus bewegen",
-      "description": "Bewegt den Mauszeiger über ein Web-Element für Hover-Effekte",
-      "keywords": [
-        "maus bewegen",
-        "hover",
-        "zeiger bewegen"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "offset": {
-          "display_name": "Versatzkoordinaten",
-          "description": "Pixel-Versatz relativ zur oberen linken Ecke des Elements (x, y)"
-        }
-      }
-    },
-    "WebActionPause": {
-      "display_name": "Aktionskette: Pause",
-      "description": "Pausiert für angegebene Millisekunden zur Simulation natürlicher Verzögerung",
-      "keywords": [
-        "pause",
-        "verzögerung",
-        "wartezeit"
-      ],
-      "fields": {
-        "value": {
-          "display_name": "Wert / Inhalt",
-          "description": "Eingabetext, auszuführender JavaScript-Code, Wartezeit oder Frame-Name"
-        }
-      }
-    },
-    "WebActionRelease": {
-      "display_name": "Aktionskette: Maustaste loslassen",
-      "description": "Lässt die Maustaste los, um den Ziehvorgang abzuschließen",
-      "keywords": [
-        "maustaste loslassen",
-        "mouse up",
-        "ziehen beenden"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        }
-      }
-    },
-    "WebActionSendText": {
-      "display_name": "Aktionskette: Text eingeben",
-      "description": "Gibt eine Zeichenfolge in der Aktionskette ein",
-      "keywords": [
-        "text eingeben",
-        "tastatureingabe",
-        "tippen"
-      ],
-      "fields": {
-        "text": {
-          "display_name": "Textinhalt",
-          "description": "Einzugebender oder abzugleichender Text"
-        },
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        }
-      }
-    },
     "WebCookies": {
       "display_name": "Cookies abrufen",
       "description": "Ruft Browser-Cookies der aktuellen Seitensitzung ab",
@@ -367,21 +182,6 @@
         }
       }
     },
-    "WebFocusDefaultFrame": {
-      "display_name": "Zum Standard-Frame wechseln",
-      "description": "Verlässt verschachtelte iFrames und wechselt zur Hauptseite zurück",
-      "keywords": [
-        "standard-frame",
-        "iframe verlassen",
-        "hauptseite"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
-        }
-      }
-    },
     "WebGetElement": {
       "display_name": "Web-Element suchen",
       "description": "Sucht und erfasst ein Web-Element anhand von ID, CSS oder XPath",
@@ -454,6 +254,10 @@
         "browser": {
           "display_name": "Browser-Typ",
           "description": "Browser-Typ oder ausführbare Datei (z. B. Chrome, Edge, Firefox)"
+        },
+        "close_policy": {
+          "display_name": "Schließrichtlinie beim Beenden",
+          "description": "Verhalten beim Beenden des Workflows (keep, close_if_launched, close_tab, always)"
         }
       }
     },
@@ -491,25 +295,6 @@
         }
       }
     },
-    "WebSwitchToFrame": {
-      "display_name": "Zu Frame wechseln",
-      "description": "Wechselt den Fokus in einen eingebetteten iFrame",
-      "keywords": [
-        "zu frame wechseln",
-        "iframe fokus",
-        "frame umschalten"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
-        },
-        "value": {
-          "display_name": "Wert / Inhalt",
-          "description": "Eingabetext, auszuführender JavaScript-Code, Wartezeit oder Frame-Name"
-        }
-      }
-    },
     "WebUploadFile": {
       "display_name": "Datei hochladen",
       "description": "Setzt den lokalen Dateipfad im Upload-Element für stillen Upload",
@@ -533,196 +318,119 @@
         }
       }
     },
-    "WebWaitAlert": {
-      "display_name": "Auf Alert warten",
-      "description": "Wartet, bis ein JavaScript-Alert oder Bestätigungsdialog erscheint",
+    "WebWait": {
+      "display_name": "Web-Bedingung abwarten",
+      "description": "Einheitliches Warten auf Elementbereitschaft, Statusänderungen, Titelübereinstimmung oder Dialoge",
       "keywords": [
-        "auf alert warten",
-        "dialog abwarten",
-        "alert dialog"
+        "Warten",
+        "Element abwarten",
+        "web_wait",
+        "wait_condition"
       ],
       "fields": {
         "driver": {
           "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
+          "description": "Browser-Sitzung oder Treiberobjekt"
         },
-        "timeout": {
-          "display_name": "Zeitüberschreitung (Sekunden)",
-          "description": "Maximale Wartezeit in Sekunden, bis die Bedingung erfüllt ist"
+        "target": {
+          "display_name": "Zielelement / Titel",
+          "description": "Element-Selektor oder erwarteter Titel"
+        },
+        "condition": {
+          "display_name": "Wartebedingung",
+          "description": "Bedingung: Clickable, Visible, Hidden, Presence, Title, Alert, Frame"
+        },
+        "timeout_ms": {
+          "display_name": "Timeout (ms)",
+          "description": "Maximale Wartezeit in Millisekunden (Standard: 5000)"
         }
       }
     },
-    "WebWaitClickable": {
-      "display_name": "Warten bis klickbar",
-      "description": "Wartet, bis ein Element sichtbar und anklickbar ist",
+    "WebSwitchFrame": {
+      "display_name": "Frame wechseln",
+      "description": "Zu bestimmtem iframe wechseln oder zum übergeordneten Dokument zurückkehren",
       "keywords": [
-        "warten bis klickbar",
-        "element klickbar",
-        "aktivierung"
+        "Frame wechseln",
+        "iframe wechseln",
+        "web_switch_frame"
       ],
       "fields": {
         "driver": {
           "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
+          "description": "Browser-Sitzung oder Treiberobjekt"
+        },
+        "frame": {
+          "display_name": "Zielframe",
+          "description": "iframe-Selektor oder 'default' / 'top'"
+        }
+      }
+    },
+    "WebDragDrop": {
+      "display_name": "Drag & Drop",
+      "description": "Element zu Zielposition ziehen oder um Pixel-Offset verschieben",
+      "keywords": [
+        "Drag & Drop",
+        "Schieberegler",
+        "web_drag_drop"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "Browser-Treiber",
+          "description": "Browser-Sitzung oder Treiberobjekt"
+        },
+        "source": {
+          "display_name": "Quellelement",
+          "description": "Zu ziehendes Element"
+        },
+        "target": {
+          "display_name": "Zielelement (Optional)",
+          "description": "Ziel für Ablage"
+        },
+        "offset_x": {
+          "display_name": "Horizontale Verschiebung (px)",
+          "description": "Horizontale Distanz in Pixeln"
+        },
+        "offset_y": {
+          "display_name": "Vertikale Verschiebung (px)",
+          "description": "Vertikale Distanz in Pixeln"
+        }
+      }
+    },
+    "WebHover": {
+      "display_name": "Mauszeiger darüberbewegen",
+      "description": "Mauszeiger über Element bewegen für Flyout-Menüs oder Tooltips",
+      "keywords": [
+        "Hover",
+        "Maus darüberbewegen",
+        "web_hover"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "Browser-Treiber",
+          "description": "Browser-Sitzung oder Treiberobjekt"
         },
         "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "timeout": {
-          "display_name": "Zeitüberschreitung (Sekunden)",
-          "description": "Maximale Wartezeit in Sekunden, bis die Bedingung erfüllt ist"
-        },
-        "by": {
-          "display_name": "Suchstrategie",
-          "description": "Strategie zur Elementlokalisierung (z. B. id, css, xpath, name, tag_name)"
+          "display_name": "Zielelement",
+          "description": "Zielelement-Selektor"
         }
       }
     },
-    "WebWaitFrameAvailable": {
-      "display_name": "Warten bis Frame bereit",
-      "description": "Wartet, bis der iFrame verfügbar ist, und wechselt zu ihm",
+    "WebActionChains": {
+      "display_name": "Aktionsketten im Batch ausführen",
+      "description": "Komplexe Maus- und Tastaturaktionen atomar nacheinander ausführen",
       "keywords": [
-        "frame bereit",
-        "iframe abwarten",
-        "warten auf frame"
+        "Aktionskette",
+        "Gestenfolge",
+        "web_action_chains"
       ],
       "fields": {
         "driver": {
           "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
+          "description": "Browser-Sitzung oder Treiberobjekt"
         },
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "timeout": {
-          "display_name": "Zeitüberschreitung (Sekunden)",
-          "description": "Maximale Wartezeit in Sekunden, bis die Bedingung erfüllt ist"
-        },
-        "by": {
-          "display_name": "Suchstrategie",
-          "description": "Strategie zur Elementlokalisierung (z. B. id, css, xpath, name, tag_name)"
-        }
-      }
-    },
-    "WebWaitPresence": {
-      "display_name": "Warten auf Element",
-      "description": "Wartet, bis das angegebene Element im DOM-Baum vorhanden ist",
-      "keywords": [
-        "warten auf element",
-        "element vorhanden",
-        "dom abwarten"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
-        },
-        "timeout": {
-          "display_name": "Zeitüberschreitung (Sekunden)",
-          "description": "Maximale Wartezeit in Sekunden, bis die Bedingung erfüllt ist"
-        },
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "by": {
-          "display_name": "Suchstrategie",
-          "description": "Strategie zur Elementlokalisierung (z. B. id, css, xpath, name, tag_name)"
-        },
-        "mode": {
-          "display_name": "Übereinstimmungsmodus",
-          "description": "Einzelnes oder alle Elemente abgleichen: first (erstes) oder all (alle)"
-        }
-      }
-    },
-    "WebWaitTitle": {
-      "display_name": "Auf Titel warten",
-      "description": "Wartet, bis der Seitentitel mit dem erwarteten Text übereinstimmt",
-      "keywords": [
-        "auf titel warten",
-        "seitentitel abwarten",
-        "titel prüfen"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
-        },
-        "text": {
-          "display_name": "Textinhalt",
-          "description": "Einzugebender oder abzugleichender Text"
-        },
-        "timeout": {
-          "display_name": "Zeitüberschreitung (Sekunden)",
-          "description": "Maximale Wartezeit in Sekunden, bis die Bedingung erfüllt ist"
-        },
-        "method": {
-          "display_name": "Vergleichsmethode",
-          "description": "Titel-Vergleichsmethode: contains (enthält), exact (exakt) oder regex (Regulärer Ausdruck)"
-        }
-      }
-    },
-    "WebWaitVisibilityByElement": {
-      "display_name": "Element-Sichtbarkeit abwarten",
-      "description": "Wartet, bis das Element sichtbar oder ausgeblendet ist",
-      "keywords": [
-        "sichtbarkeit abwarten",
-        "element sichtbar",
-        "element verborgen"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
-        },
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "timeout": {
-          "display_name": "Zeitüberschreitung (Sekunden)",
-          "description": "Maximale Wartezeit in Sekunden, bis die Bedingung erfüllt ist"
-        },
-        "visibility": {
-          "display_name": "Erwartete Sichtbarkeit",
-          "description": "Erwarteter Sichtbarkeitsstatus: visible (sichtbar) oder hidden (ausgeblendet)"
-        }
-      }
-    },
-    "WebWaitVisibilityByLocator": {
-      "display_name": "Sichtbarkeit nach Locator abwarten",
-      "description": "Wartet, bis das per Locator definierte Element sichtbar ist",
-      "keywords": [
-        "sichtbarkeit nach locator",
-        "locator sichtbar",
-        "anzeige abwarten"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Browser-Treiber",
-          "description": "Browser-Sitzung oder Treiber-Instanz"
-        },
-        "element": {
-          "display_name": "Ziel-Element",
-          "description": "Web-Element-Handle oder Selektor-Ausdruck"
-        },
-        "timeout": {
-          "display_name": "Zeitüberschreitung (Sekunden)",
-          "description": "Maximale Wartezeit in Sekunden, bis die Bedingung erfüllt ist"
-        },
-        "by": {
-          "display_name": "Suchstrategie",
-          "description": "Strategie zur Elementlokalisierung (z. B. id, css, xpath, name, tag_name)"
-        },
-        "visibility": {
-          "display_name": "Erwartete Sichtbarkeit",
-          "description": "Erwarteter Sichtbarkeitsstatus: visible (sichtbar) oder hidden (ausgeblendet)"
-        },
-        "mode": {
-          "display_name": "Übereinstimmungsmodus",
-          "description": "Einzelnes oder alle Elemente abgleichen: first (erstes) oder all (alle)"
+        "steps": {
+          "display_name": "Schritte (JSON)",
+          "description": "JSON-Array von Aktionsschritten"
         }
       }
     }

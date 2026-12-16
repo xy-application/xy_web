@@ -3,191 +3,6 @@
   "description": "Fournit la navigation automatisée sur Chrome/Edge, le clic sur les éléments, le remplissage de formulaires, l'extraction de tableaux et la gestion des onglets",
   "group": "Automatisation Web",
   "actions": {
-    "WebActionChainsPerform": {
-      "display_name": "Exécuter la chaîne d'actions",
-      "description": "Exécute une séquence d'actions de navigation telles que glisser-déposer ou raccourcis clavier",
-      "keywords": [
-        "chaîne d'actions",
-        "action chains",
-        "gestes",
-        "séquence"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
-        }
-      }
-    },
-    "WebActionClick": {
-      "display_name": "Chaîne d'actions : Clic",
-      "description": "Ajoute un clic de souris dans la séquence d'actions",
-      "keywords": [
-        "clic chaîne",
-        "chain click",
-        "clic souris"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        }
-      }
-    },
-    "WebActionClickHold": {
-      "display_name": "Chaîne d'actions : Maintenir le clic",
-      "description": "Maintient le bouton gauche de la souris enfoncé pour un glissement",
-      "keywords": [
-        "maintenir clic",
-        "click and hold",
-        "bouton enfoncé"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        }
-      }
-    },
-    "WebActionDoubleClick": {
-      "display_name": "Chaîne d'actions : Double-clic",
-      "description": "Ajoute un double-clic de souris dans la séquence d'actions",
-      "keywords": [
-        "double clic",
-        "chain double click"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        }
-      }
-    },
-    "WebActionDragDrop": {
-      "display_name": "Chaîne d'actions : Glisser-déposer",
-      "description": "Glisse un élément Web et le dépose sur la cible",
-      "keywords": [
-        "glisser déposer",
-        "drag and drop",
-        "curseur"
-      ],
-      "fields": {
-        "source": {
-          "display_name": "Élément source / Écran",
-          "description": "Élément source pour le glissement ou source de capture d'écran"
-        },
-        "target": {
-          "display_name": "Cible de dépôt",
-          "description": "Position ou élément cible pour le dépôt"
-        }
-      }
-    },
-    "WebActionKeyDown": {
-      "display_name": "Chaîne d'actions : Touche enfoncée",
-      "description": "Maintient enfoncée une touche telle que Ctrl, Maj ou Alt",
-      "keywords": [
-        "touche enfoncée",
-        "key down",
-        "modificateur"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "key": {
-          "display_name": "Nom de la touche",
-          "description": "Code de touche ou touche de contrôle (ex. Entrée, Maj, Ctrl)"
-        }
-      }
-    },
-    "WebActionKeyUp": {
-      "display_name": "Chaîne d'actions : Relâcher la touche",
-      "description": "Relâche une touche de contrôle précédemment enfoncée",
-      "keywords": [
-        "relâcher touche",
-        "key up",
-        "libérer touche"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "key": {
-          "display_name": "Nom de la touche",
-          "description": "Code de touche ou touche de contrôle (ex. Entrée, Maj, Ctrl)"
-        }
-      }
-    },
-    "WebActionMoveTo": {
-      "display_name": "Chaîne d'actions : Déplacer la souris",
-      "description": "Déplace le curseur de la souris sur un élément Web pour simuler le survol",
-      "keywords": [
-        "déplacer souris",
-        "survol",
-        "hover"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "offset": {
-          "display_name": "Décalage de coordonnées",
-          "description": "Décalage en pixels par rapport au coin supérieur gauche (x, y)"
-        }
-      }
-    },
-    "WebActionPause": {
-      "display_name": "Chaîne d'actions : Pause",
-      "description": "Suspend l'exécution pendant un délai spécifié en millisecondes",
-      "keywords": [
-        "pause",
-        "délai",
-        "attente"
-      ],
-      "fields": {
-        "value": {
-          "display_name": "Valeur / Contenu",
-          "description": "Texte saisi, script JavaScript, délai d'attente ou nom du cadre"
-        }
-      }
-    },
-    "WebActionRelease": {
-      "display_name": "Chaîne d'actions : Relâcher la souris",
-      "description": "Relâche le bouton de la souris pour terminer le glissement",
-      "keywords": [
-        "relâcher souris",
-        "mouse up",
-        "fin glissement"
-      ],
-      "fields": {
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        }
-      }
-    },
-    "WebActionSendText": {
-      "display_name": "Chaîne d'actions : Saisir du texte",
-      "description": "Saisit du texte au cours de la chaîne d'actions",
-      "keywords": [
-        "saisir texte",
-        "taper texte",
-        "texte chaîne"
-      ],
-      "fields": {
-        "text": {
-          "display_name": "Contenu textuel",
-          "description": "Chaîne de texte à saisir ou à faire correspondre"
-        },
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        }
-      }
-    },
     "WebCookies": {
       "display_name": "Obtenir les cookies",
       "description": "Récupère les cookies de session de la page Web active",
@@ -367,21 +182,6 @@
         }
       }
     },
-    "WebFocusDefaultFrame": {
-      "display_name": "Revenir au cadre principal",
-      "description": "Quitte les iframes et revient au niveau principal de la page",
-      "keywords": [
-        "cadre principal",
-        "quitter iframe",
-        "page principale"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
-        }
-      }
-    },
     "WebGetElement": {
       "display_name": "Trouver l'élément Web",
       "description": "Localise un élément Web à l'aide d'un sélecteur CSS, XPath ou ID",
@@ -453,6 +253,10 @@
         "browser": {
           "display_name": "Type de navigateur",
           "description": "Type de navigateur ou exécutable (ex. Chrome, Edge, Firefox)"
+        },
+        "close_policy": {
+          "display_name": "Politique de fermeture en fin de flux",
+          "description": "Comportement de fermeture à la fin du flux (keep, close_if_launched, close_tab, always)"
         }
       }
     },
@@ -490,25 +294,6 @@
         }
       }
     },
-    "WebSwitchToFrame": {
-      "display_name": "Basculer vers le cadre",
-      "description": "Bascule le focus vers une iframe intégrée dans la page",
-      "keywords": [
-        "basculer cadre",
-        "entrer iframe",
-        "focus iframe"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
-        },
-        "value": {
-          "display_name": "Valeur / Contenu",
-          "description": "Texte saisi, script JavaScript, délai d'attente ou nom du cadre"
-        }
-      }
-    },
     "WebUploadFile": {
       "display_name": "Téléverser un fichier",
       "description": "Définit le chemin du fichier local dans le champ de téléversement",
@@ -532,196 +317,119 @@
         }
       }
     },
-    "WebWaitAlert": {
-      "display_name": "Attendre l'alerte",
-      "description": "Attend l'apparition d'une boîte de dialogue JavaScript",
+    "WebWait": {
+      "display_name": "Attendre une condition web",
+      "description": "Attente unifiée de disponibilité d'élément, changement d'état, titre ou boîte de dialogue",
       "keywords": [
-        "attendre alerte",
-        "attendre dialogue",
-        "attendre popup"
+        "attente",
+        "attendre élément",
+        "web_wait",
+        "wait_condition"
       ],
       "fields": {
         "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
+          "display_name": "Pilote de navigateur",
+          "description": "Session ou objet pilote"
         },
-        "timeout": {
-          "display_name": "Délai d'attente (secondes)",
-          "description": "Délai d'attente maximal en secondes avant expiration"
+        "target": {
+          "display_name": "Élément cible / Titre",
+          "description": "Sélecteur d'élément ou titre attendu"
+        },
+        "condition": {
+          "display_name": "Condition d'attente",
+          "description": "Condition: Clickable, Visible, Hidden, Presence, Title, Alert, Frame"
+        },
+        "timeout_ms": {
+          "display_name": "Délai d'attente (ms)",
+          "description": "Délai maximal en millisecondes (par défaut: 5000)"
         }
       }
     },
-    "WebWaitClickable": {
-      "display_name": "Attendre élément cliquable",
-      "description": "Attend que l'élément soit visible et activé pour le clic",
+    "WebSwitchFrame": {
+      "display_name": "Changer de cadre",
+      "description": "Basculer vers un iframe spécifique ou revenir au document principal",
       "keywords": [
-        "attendre cliquable",
-        "élément cliquable",
-        "attente bouton"
+        "changer iframe",
+        "sortir iframe",
+        "web_switch_frame"
       ],
       "fields": {
         "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
+          "display_name": "Pilote de navigateur",
+          "description": "Session ou objet pilote"
+        },
+        "frame": {
+          "display_name": "Cadre cible",
+          "description": "Sélecteur iframe ou 'default' / 'top'"
+        }
+      }
+    },
+    "WebDragDrop": {
+      "display_name": "Glisser-déposer",
+      "description": "Faire glisser un élément vers une cible ou le déplacer par décalage de pixels",
+      "keywords": [
+        "glisser déposer",
+        "glissière",
+        "web_drag_drop"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "Pilote de navigateur",
+          "description": "Session ou objet pilote"
+        },
+        "source": {
+          "display_name": "Élément source",
+          "description": "Élément à faire glisser"
+        },
+        "target": {
+          "display_name": "Élément cible (optionnel)",
+          "description": "Cible de dépôt"
+        },
+        "offset_x": {
+          "display_name": "Décalage horizontal (px)",
+          "description": "Distance horizontale en pixels"
+        },
+        "offset_y": {
+          "display_name": "Décalage vertical (px)",
+          "description": "Distance verticale en pixels"
+        }
+      }
+    },
+    "WebHover": {
+      "display_name": "Survoler l'élément",
+      "description": "Survoler un élément avec la souris pour afficher un menu déroulant ou une infobulle",
+      "keywords": [
+        "survol souris",
+        "survoler élément",
+        "web_hover"
+      ],
+      "fields": {
+        "driver": {
+          "display_name": "Pilote de navigateur",
+          "description": "Session ou objet pilote"
         },
         "element": {
           "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "timeout": {
-          "display_name": "Délai d'attente (secondes)",
-          "description": "Délai d'attente maximal en secondes avant expiration"
-        },
-        "by": {
-          "display_name": "Stratégie de localisation",
-          "description": "Stratégie de localisation d'élément (ex. id, css, xpath, name, tag_name)"
+          "description": "Sélecteur d'élément"
         }
       }
     },
-    "WebWaitFrameAvailable": {
-      "display_name": "Attendre cadre disponible",
-      "description": "Attend que l'iframe soit disponible et bascule dessus",
+    "WebActionChains": {
+      "display_name": "Exécuter la chaîne d'actions",
+      "description": "Exécuter atomiquement une suite séquentielle d'actions souris et clavier par lot",
       "keywords": [
-        "attendre cadre",
-        "iframe disponible",
-        "attente frame"
+        "chaîne d'actions",
+        "gestes séquentiels",
+        "web_action_chains"
       ],
       "fields": {
         "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
+          "display_name": "Pilote de navigateur",
+          "description": "Session ou objet pilote"
         },
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "timeout": {
-          "display_name": "Délai d'attente (secondes)",
-          "description": "Délai d'attente maximal en secondes avant expiration"
-        },
-        "by": {
-          "display_name": "Stratégie de localisation",
-          "description": "Stratégie de localisation d'élément (ex. id, css, xpath, name, tag_name)"
-        }
-      }
-    },
-    "WebWaitPresence": {
-      "display_name": "Attendre présence d'élément",
-      "description": "Attend que l'élément spécifié soit présent dans le DOM",
-      "keywords": [
-        "attendre présence",
-        "élément présent",
-        "attente dom"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
-        },
-        "timeout": {
-          "display_name": "Délai d'attente (secondes)",
-          "description": "Délai d'attente maximal en secondes avant expiration"
-        },
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "by": {
-          "display_name": "Stratégie de localisation",
-          "description": "Stratégie de localisation d'élément (ex. id, css, xpath, name, tag_name)"
-        },
-        "mode": {
-          "display_name": "Mode de correspondance",
-          "description": "Faire correspondre un seul ou tous les éléments : first (premier) ou all (tous)"
-        }
-      }
-    },
-    "WebWaitTitle": {
-      "display_name": "Attendre le titre",
-      "description": "Attend que le titre de la page corresponde ou contienne le texte",
-      "keywords": [
-        "attendre titre",
-        "titre de page",
-        "vérifier titre"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
-        },
-        "text": {
-          "display_name": "Contenu textuel",
-          "description": "Chaîne de texte à saisir ou à faire correspondre"
-        },
-        "timeout": {
-          "display_name": "Délai d'attente (secondes)",
-          "description": "Délai d'attente maximal en secondes avant expiration"
-        },
-        "method": {
-          "display_name": "Méthode de correspondance",
-          "description": "Méthode de correspondance du titre : contains (contient), exact ou regex"
-        }
-      }
-    },
-    "WebWaitVisibilityByElement": {
-      "display_name": "Attendre visibilité (Élément)",
-      "description": "Attend que l'élément Web donné devienne visible ou masqué",
-      "keywords": [
-        "attendre visibilité",
-        "élément visible",
-        "élément masqué"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
-        },
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "timeout": {
-          "display_name": "Délai d'attente (secondes)",
-          "description": "Délai d'attente maximal en secondes avant expiration"
-        },
-        "visibility": {
-          "display_name": "Visibilité attendue",
-          "description": "État de visibilité attendu : visible ou hidden (masqué)"
-        }
-      }
-    },
-    "WebWaitVisibilityByLocator": {
-      "display_name": "Attendre visibilité par sélecteur",
-      "description": "Attend que l'élément ciblé devienne visible ou masqué",
-      "keywords": [
-        "visibilité par sélecteur",
-        "attendre affichage",
-        "sélecteur visible"
-      ],
-      "fields": {
-        "driver": {
-          "display_name": "Pilote du navigateur",
-          "description": "Session du navigateur ou instance du pilote"
-        },
-        "element": {
-          "display_name": "Élément cible",
-          "description": "Descripteur de l'élément Web ou expression du sélecteur"
-        },
-        "timeout": {
-          "display_name": "Délai d'attente (secondes)",
-          "description": "Délai d'attente maximal en secondes avant expiration"
-        },
-        "by": {
-          "display_name": "Stratégie de localisation",
-          "description": "Stratégie de localisation d'élément (ex. id, css, xpath, name, tag_name)"
-        },
-        "visibility": {
-          "display_name": "Visibilité attendue",
-          "description": "État de visibilité attendu : visible ou hidden (masqué)"
-        },
-        "mode": {
-          "display_name": "Mode de correspondance",
-          "description": "Faire correspondre un seul ou tous les éléments : first (premier) ou all (tous)"
+        "steps": {
+          "display_name": "Liste d'étapes (JSON)",
+          "description": "Tableau JSON d'actions séquentielles"
         }
       }
     }
