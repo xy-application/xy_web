@@ -1,6 +1,6 @@
 # 🌐 Web 自动化组件套件 (Web Automation Suite)
 
-[![Plugin Version](https://img.shields.io/badge/version-0.57.0-blue.svg)](manifest.json)
+[![Plugin Version](https://img.shields.io/badge/version-0.57.1-blue.svg)](manifest.json)
 [![Group](https://img.shields.io/badge/group-Web-cyan.svg)](#)
 [![Platform](https://img.shields.io/badge/platform-All-green.svg)](#)
 [![License](https://img.shields.io/badge/license-Freeware-brightgreen.svg)](#)
